@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Feather Film Creations — Music & Creative Studio | Coimbatore</title>
-  
+  <title>Feather Film Creations — Music &amp; Creative Studio | Coimbatore</title>
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <!-- Google Fonts: Inter, Playfair Display & Great Vibes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
-  
+
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -54,7 +54,7 @@
           }
         }
       }
-    }
+    };
   </script>
 
   <style>
@@ -120,7 +120,7 @@
         <!-- Brand Logo (Poster Feather + Film Reel Emblem) -->
         <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
           <div class="w-12 h-12 rounded-2xl bg-lavender-100 border-2 border-royal-600/25 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-            <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none">
+            <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" aria-hidden="true">
               <!-- Film Reel Circle (Right) -->
               <circle cx="42" cy="36" r="14" fill="#5B1377"/>
               <circle cx="42" cy="36" r="3" fill="#FFFFFF"/>
@@ -155,13 +155,13 @@
             <i data-lucide="phone" class="w-3.5 h-3.5 text-royal-700"></i>
             <span>9500671323</span>
           </a>
-          <button onclick="openEnrollModal('Free Demo Class Inquiry')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs sm:text-sm shadow-md shadow-gold-400/35 border border-gold-500/40 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+          <button type="button" onclick="openEnrollModal('Free Demo Class Inquiry')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs sm:text-sm shadow-md shadow-gold-400/35 border border-gold-500/40 transition-all transform hover:-translate-y-0.5 cursor-pointer">
             Join Our Classes
           </button>
         </div>
 
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-lavender-100 text-royal-700 hover:bg-lavender-200 border border-lavender-300">
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-lavender-100 text-royal-700 hover:bg-lavender-200 border border-lavender-300">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -178,7 +178,7 @@
         <a href="tel:+919500671323" class="py-3 rounded-xl bg-lavender-100 border border-royal-600/20 text-royal-700 font-bold text-xs flex items-center justify-center gap-1.5">
           <i data-lucide="phone" class="w-4 h-4"></i> Call 9500671323
         </a>
-        <button onclick="closeMobileMenu(); openEnrollModal('Free Demo Class Inquiry')" class="py-3 rounded-xl bg-gold-400 text-royal-900 font-extrabold text-xs shadow-sm">
+        <button type="button" onclick="closeMobileMenu(); openEnrollModal('Free Demo Class Inquiry')" class="py-3 rounded-xl bg-gold-400 text-royal-900 font-extrabold text-xs shadow-sm">
           Join Our Classes
         </button>
       </div>
@@ -187,8 +187,8 @@
 
   <!-- ==================== BRIGHT LAVENDER-TO-WHITE HERO SECTION ==================== -->
   <section class="relative poster-hero-bg pt-12 pb-20 lg:pt-16 lg:pb-24 overflow-hidden border-b border-lavender-200">
-    <!-- Subtle Musical Staff Curves & Floating Notes (Matching Poster) -->
-    <svg class="absolute top-0 left-0 w-full h-72 opacity-30 pointer-events-none" viewBox="0 0 1440 280" fill="none" preserveAspectRatio="none">
+    <!-- Subtle Musical Staff Curves & Floating Notes -->
+    <svg class="absolute top-0 left-0 w-full h-72 opacity-30 pointer-events-none" viewBox="0 0 1440 280" fill="none" preserveAspectRatio="none" aria-hidden="true">
       <path d="M-40 160 C 320 40, 760 240, 1480 90" stroke="#8A28B0" stroke-width="1.5"/>
       <path d="M-40 175 C 320 55, 760 255, 1480 105" stroke="#8A28B0" stroke-width="1.5"/>
       <path d="M-40 190 C 320 70, 760 270, 1480 120" stroke="#8A28B0" stroke-width="1.5"/>
@@ -196,11 +196,11 @@
     </svg>
 
     <!-- Decorative Floating Music Note & Top-Right Film Strip -->
-    <svg class="hidden md:block absolute top-10 left-8 w-20 h-20 text-royal-600/25 float-slow pointer-events-none" viewBox="0 0 64 64" fill="currentColor">
+    <svg class="hidden md:block absolute top-10 left-8 w-20 h-20 text-royal-600/25 float-slow pointer-events-none" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
       <path d="M24 12v31.1A7.96 7.96 0 0 0 20 42c-4.42 0-8 3.13-8 7s3.58 7 8 7 8-3.13 8-7V22h18v15.1A7.96 7.96 0 0 0 42 36c-4.42 0-8 3.13-8 7s3.58 7 8 7 8-3.13 8-7V12H24z"/>
     </svg>
 
-    <svg class="hidden lg:block absolute -top-4 -right-6 w-64 h-40 text-royal-600/15 rotate-12 pointer-events-none" viewBox="0 0 220 120" fill="none">
+    <svg class="hidden lg:block absolute -top-4 -right-6 w-64 h-40 text-royal-600/15 rotate-12 pointer-events-none" viewBox="0 0 220 120" fill="none" aria-hidden="true">
       <rect x="10" y="15" width="200" height="80" rx="8" stroke="currentColor" stroke-width="4"/>
       <line x1="10" y1="32" x2="210" y2="32" stroke="currentColor" stroke-width="3"/>
       <line x1="10" y1="78" x2="210" y2="78" stroke="currentColor" stroke-width="3"/>
@@ -237,7 +237,7 @@
             Discover structured, hands-on training in <strong class="text-royal-800">Drums Classes</strong>, <strong class="text-royal-800">Keyboard Classes</strong>, <strong class="text-royal-800">Music Composing</strong>, and <strong class="text-royal-800">Video Editing</strong>—with certified coaching for <span class="font-bold text-royal-700 underline decoration-gold-400 decoration-2 underline-offset-4">Trinity London Grade Exams</span>.
           </p>
 
-          <!-- 4 Royal Purple Core Program Pills (Matching Poster Layout) -->
+          <!-- 4 Royal Purple Core Program Pills -->
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 max-w-2xl mx-auto lg:mx-0">
             <a href="#courses" class="px-3.5 py-3 rounded-full bg-royal-700 hover:bg-royal-600 text-white shadow-md shadow-royal-700/20 flex items-center gap-2 justify-center transition-all">
               <i data-lucide="disc" class="w-4 h-4 text-gold-400 shrink-0"></i>
@@ -259,7 +259,7 @@
 
           <!-- Primary Action Buttons -->
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
-            <button onclick="openEnrollModal('Free Demo Class — General Inquiry')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-gold-400/40 border border-gold-500/40 transition-all cursor-pointer">
+            <button type="button" onclick="openEnrollModal('Free Demo Class — General Inquiry')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-gold-400/40 border border-gold-500/40 transition-all cursor-pointer">
               <span>Book a Demo Class</span>
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </button>
@@ -286,43 +286,34 @@
 
             <!-- Custom SVG Illustration: Maroon Acoustic Drum Kit + Electronic Keyboard on Stand -->
             <div class="my-5 rounded-2xl bg-gradient-to-b from-lavender-100 to-lavender-50 border border-lavender-200 p-4 relative overflow-hidden">
-              <svg class="w-full h-48 mx-auto" viewBox="0 0 360 170" fill="none">
+              <svg class="w-full h-48 mx-auto" viewBox="0 0 360 170" fill="none" aria-label="Drum Kit and Keyboard Illustration">
                 <!-- Background Musical Staff Arc -->
                 <path d="M10 35 Q180 5 350 40" stroke="#721C94" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
                 <path d="M10 47 Q180 17 350 52" stroke="#721C94" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
                 <path d="M10 59 Q180 29 350 64" stroke="#EAB308" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
 
-                <!-- Drum Kit Illustration (Left - Maroon & Gold matching Poster) -->
+                <!-- Drum Kit Illustration (Left) -->
                 <g transform="translate(26, 30)">
-                  <!-- Cymbals -->
                   <ellipse cx="26" cy="24" rx="22" ry="5" fill="#EAB308" stroke="#CA8A04" stroke-width="1"/>
                   <line x1="26" y1="24" x2="26" y2="112" stroke="#52525B" stroke-width="2.2"/>
                   <ellipse cx="126" cy="30" rx="20" ry="4.5" fill="#EAB308" stroke="#CA8A04" stroke-width="1"/>
                   <line x1="126" y1="30" x2="126" y2="112" stroke="#52525B" stroke-width="2.2"/>
-                  <!-- Rack Toms -->
                   <rect x="46" y="38" width="26" height="20" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
                   <rect x="78" y="38" width="26" height="20" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
-                  <!-- Snare & Floor Tom -->
                   <rect x="20" y="64" width="28" height="16" rx="3" fill="#581023" stroke="#A1A1AA" stroke-width="1.5"/>
                   <rect x="104" y="64" width="30" height="28" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
-                  <!-- Bass Drum -->
                   <circle cx="76" cy="86" r="27" fill="#18181B" stroke="#D4D4D8" stroke-width="3"/>
                   <circle cx="76" cy="86" r="20" fill="#27272A" stroke="#F9C835" stroke-width="1.5"/>
                   <text x="76" y="89" text-anchor="middle" fill="#F9C835" font-size="8" font-family="serif" font-weight="bold">FFC</text>
                 </g>
 
-                <!-- Electronic Keyboard on X-Stand (Right - matching Poster) -->
+                <!-- Electronic Keyboard on X-Stand (Right) -->
                 <g transform="translate(205, 50)">
-                  <!-- X-Stand -->
                   <line x1="25" y1="45" x2="105" y2="96" stroke="#27272A" stroke-width="3.5" stroke-linecap="round"/>
                   <line x1="105" y1="45" x2="25" y2="96" stroke="#27272A" stroke-width="3.5" stroke-linecap="round"/>
-                  <!-- Keyboard Chassis -->
                   <rect x="5" y="18" width="120" height="32" rx="5" fill="#1F2937" stroke="#5B1377" stroke-width="1.8"/>
-                  <!-- LCD Screen -->
                   <rect x="48" y="22" width="34" height="8" rx="2" fill="#38BDF8"/>
-                  <!-- White Keys -->
                   <rect x="11" y="33" width="108" height="14" rx="2" fill="#FFFFFF"/>
-                  <!-- Black Keys -->
                   <rect x="17" y="33" width="5" height="8" fill="#111827"/>
                   <rect x="26" y="33" width="5" height="8" fill="#111827"/>
                   <rect x="40" y="33" width="5" height="8" fill="#111827"/>
@@ -336,7 +327,7 @@
               </svg>
             </div>
 
-            <!-- Golden-Yellow Banner from Poster: "Online Drums Classes Also Available" -->
+            <!-- Golden-Yellow Banner: "Online Drums Classes Also Available" -->
             <div class="rounded-2xl bg-gradient-to-r from-gold-300 via-gold-400 to-gold-300 p-4 text-royal-900 flex items-center justify-between gap-3 shadow-md border border-gold-500/40">
               <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-300 flex items-center justify-center shrink-0 shadow-sm">
@@ -347,7 +338,7 @@
                   <div class="text-[11px] font-semibold text-royal-800">1-on-1 Live Multi-Camera Coaching</div>
                 </div>
               </div>
-              <button onclick="openEnrollModal('Online Drums Classes (Live 1-on-1)')" class="px-3.5 py-2 rounded-xl bg-royal-700 hover:bg-royal-600 text-white text-xs font-bold shrink-0 shadow-sm transition-colors cursor-pointer">
+              <button type="button" onclick="openEnrollModal('Online Drums Classes (Live 1-on-1)')" class="px-3.5 py-2 rounded-xl bg-royal-700 hover:bg-royal-600 text-white text-xs font-bold shrink-0 shadow-sm transition-colors cursor-pointer">
                 Enroll
               </button>
             </div>
@@ -372,16 +363,16 @@
 
         <!-- Category Filter Tabs -->
         <div class="flex flex-wrap gap-2">
-          <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
             All Programs (5)
           </button>
-          <button data-filter="instrumental" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          <button type="button" data-filter="instrumental" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
             Instrumental
           </button>
-          <button data-filter="creative" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          <button type="button" data-filter="creative" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
             Creative Studio
           </button>
-          <button data-filter="online" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          <button type="button" data-filter="online" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
             Online Available
           </button>
         </div>
@@ -397,7 +388,6 @@
   <!-- ==================== TRINITY COLLEGE LONDON GRADE EXAMS SECTION ==================== -->
   <section id="trinity" class="py-20 bg-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Gold-Trimmed Card matching Poster's Trinity London Banner -->
       <div class="rounded-3xl bg-gradient-to-br from-lavender-100 via-white to-gold-200/40 border-2 border-gold-400 p-7 sm:p-12 shadow-xl shadow-gold-400/15">
         <div class="grid lg:grid-cols-12 gap-10 items-center">
           
@@ -405,7 +395,6 @@
           <div class="lg:col-span-6 space-y-5">
             <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-gold-400/40">
               <div class="inline-flex items-center gap-3">
-                <!-- Gold Rosette Medal Badge -->
                 <div class="w-12 h-12 rounded-2xl bg-gold-400 text-royal-900 flex items-center justify-center shadow-md border border-gold-500">
                   <i data-lucide="award" class="w-7 h-7"></i>
                 </div>
@@ -415,7 +404,6 @@
                 </div>
               </div>
 
-              <!-- Trinity College London Style Wordmark -->
               <div class="px-4 py-2 rounded-xl bg-white border border-lavender-300 shadow-sm text-right">
                 <div class="text-base font-extrabold tracking-widest text-plum-900 leading-none">TRINITY</div>
                 <div class="text-[9px] font-bold tracking-[0.18em] text-plum-600 mt-0.5">COLLEGE LONDON</div>
@@ -442,7 +430,7 @@
             </div>
 
             <div class="pt-2">
-              <button onclick="openEnrollModal('Trinity London Grade Exam Preparation')" class="px-6 py-3.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-sm inline-flex items-center gap-2 shadow-lg shadow-royal-700/25 transition-all cursor-pointer">
+              <button type="button" onclick="openEnrollModal('Trinity London Grade Exam Preparation')" class="px-6 py-3.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-sm inline-flex items-center gap-2 shadow-lg shadow-royal-700/25 transition-all cursor-pointer">
                 <span>Register for Trinity Grade Prep</span>
                 <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400"></i>
               </button>
@@ -462,13 +450,13 @@
 
               <!-- Grade Selector Pills -->
               <div class="grid grid-cols-3 gap-2 mb-5" id="trinityLevelTabs">
-                <button onclick="selectTrinityLevel('foundation')" data-level="foundation" class="trinity-tab py-2.5 px-3 rounded-xl bg-royal-700 text-white font-bold text-xs cursor-pointer transition-all shadow-sm">
+                <button type="button" onclick="selectTrinityLevel('foundation')" data-level="foundation" class="trinity-tab py-2.5 px-3 rounded-xl bg-royal-700 text-white font-bold text-xs cursor-pointer transition-all shadow-sm">
                   Initial – Grade 2
                 </button>
-                <button onclick="selectTrinityLevel('intermediate')" data-level="intermediate" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
+                <button type="button" onclick="selectTrinityLevel('intermediate')" data-level="intermediate" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
                   Grades 3 – 5
                 </button>
-                <button onclick="selectTrinityLevel('advanced')" data-level="advanced" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
+                <button type="button" onclick="selectTrinityLevel('advanced')" data-level="advanced" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
                   Grades 6 – 8
                 </button>
               </div>
@@ -499,7 +487,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-3">
-          <button onclick="openAdminPanel()" class="px-4 py-2.5 rounded-full bg-white hover:bg-lavender-100 text-royal-700 border-2 border-royal-700/25 font-bold text-xs inline-flex items-center gap-2 shadow-sm transition-all cursor-pointer">
+          <button type="button" onclick="openAdminPanel()" class="px-4 py-2.5 rounded-full bg-white hover:bg-lavender-100 text-royal-700 border-2 border-royal-700/25 font-bold text-xs inline-flex items-center gap-2 shadow-sm transition-all cursor-pointer">
             <i data-lucide="shield-check" class="w-4 h-4 text-royal-700"></i>
             <span>Admin: Manage Photos</span>
           </button>
@@ -508,19 +496,19 @@
 
       <!-- Gallery Category Filter Bar -->
       <div id="galleryFilterBar" class="flex flex-wrap gap-2 mb-8">
-        <button data-gfilter="all" onclick="setGalleryFilter('all')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
+        <button type="button" data-gfilter="all" onclick="setGalleryFilter('all')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
           All Photos
         </button>
-        <button data-gfilter="Drums & Online Classes" onclick="setGalleryFilter('Drums & Online Classes')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+        <button type="button" data-gfilter="Drums & Online Classes" onclick="setGalleryFilter('Drums & Online Classes')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
           Drums &amp; Online Classes
         </button>
-        <button data-gfilter="Keyboard & Trinity Prep" onclick="setGalleryFilter('Keyboard & Trinity Prep')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+        <button type="button" data-gfilter="Keyboard & Trinity Prep" onclick="setGalleryFilter('Keyboard & Trinity Prep')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
           Keyboard &amp; Trinity Prep
         </button>
-        <button data-gfilter="Composing & Video Editing" onclick="setGalleryFilter('Composing & Video Editing')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+        <button type="button" data-gfilter="Composing & Video Editing" onclick="setGalleryFilter('Composing & Video Editing')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
           Composing &amp; Video Editing
         </button>
-        <button data-gfilter="Events & Performances" onclick="setGalleryFilter('Events & Performances')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+        <button type="button" data-gfilter="Events & Performances" onclick="setGalleryFilter('Events & Performances')" class="gfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
           Events &amp; Performances
         </button>
       </div>
@@ -534,89 +522,148 @@
 
   <!-- ==================== INTERACTIVE STUDIO & SOUND PLAYGROUND (LIGHT THEME) ==================== -->
   <section id="studio-lab" class="py-20 bg-white border-y border-lavender-200">
-              <span class="text-[10px] font-mono text-gold-300">Closed Hat</span>
-            </button>
-            <button onclick="playDrumSound('tom1')" id="pad-tom1" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
-              <span class="text-sm font-extrabold text-plum-900">HIGH TOM</span>
-              <span class="text-[10px] font-mono text-royal-700">Rack Tom 1</span>
-            </button>
-            <button onclick="playDrumSound('tom2')" id="pad-tom2" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
-              <span class="text-sm font-extrabold text-plum-900">FLOOR TOM</span>
-              <span class="text-[10px] font-mono text-royal-700">Low Tom</span>
-            </button>
-            <button onclick="playDrumSound('crash')" id="pad-crash" class="h-24 rounded-2xl bg-gold-200 hover:bg-gold-300 border border-gold-400 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
-              <span class="text-sm font-extrabold text-royal-900">CRASH</span>
-              <span class="text-[10px] font-mono text-royal-800">Cymbal</span>
-            </button>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Interactive Studio Lab</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mt-2">Test Drive Our Drums &amp; Keyboard</h2>
+        <p class="text-sm text-plum-600 mt-2">
+          Tap the 6-pad studio drum kit, toggle the 120 BPM metronome or groove loop, and play melodies on the 1-octave keyboard.
+        </p>
+      </div>
+
+      <!-- Balanced 2-Column Grid -->
+      <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+        
+        <!-- Left Card: 6-Pad Acoustic & Electronic Drum Kit -->
+        <div class="rounded-3xl bg-white border border-lavender-300 p-6 sm:p-7 shadow-lg flex flex-col justify-between">
+          <div>
+            <!-- Card Header with Metronome & Play Beat Controls -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shadow-sm shrink-0">
+                  <i data-lucide="disc" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg font-bold text-plum-900">6-Pad Studio Drum Kit</h3>
+                  <p class="text-xs text-plum-600">Tap pads or trigger a live rock/pop groove</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button type="button" id="metronomeBtn" onclick="toggleMetronome()" class="px-3.5 py-2 rounded-full bg-lavender-100 hover:bg-lavender-200 text-royal-700 border border-royal-600/20 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                  <i data-lucide="timer" class="w-3.5 h-3.5"></i>
+                  <span id="metronomeBtnText">Metronome</span>
+                </button>
+                <button type="button" id="grooveBtn" onclick="toggleDrumGroove()" class="px-4 py-2 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 border border-gold-500/40 font-extrabold text-xs flex items-center gap-1.5 shadow-sm transition-all cursor-pointer">
+                  <span id="grooveIconWrap" class="inline-flex items-center"><i data-lucide="play" class="w-3.5 h-3.5"></i></span>
+                  <span id="grooveBtnText">Play Beat</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 3x2 Drum Pads Grid -->
+            <div class="grid grid-cols-3 gap-3 select-none">
+              <button type="button" onpointerdown="playDrumSound('kick')" id="pad-kick" class="h-24 rounded-2xl bg-royal-700 hover:bg-royal-600 text-white border border-royal-800 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 shadow-sm cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold tracking-wide">KICK</span>
+                <span class="text-[10px] font-mono text-gold-300">Bass Drum [A]</span>
+              </button>
+              <button type="button" onpointerdown="playDrumSound('snare')" id="pad-snare" class="h-24 rounded-2xl bg-royal-700 hover:bg-royal-600 text-white border border-royal-800 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 shadow-sm cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold tracking-wide">SNARE</span>
+                <span class="text-[10px] font-mono text-gold-300">Acoustic [S]</span>
+              </button>
+              <button type="button" onpointerdown="playDrumSound('hihat')" id="pad-hihat" class="h-24 rounded-2xl bg-royal-700 hover:bg-royal-600 text-white border border-royal-800 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 shadow-sm cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold tracking-wide">HI-HAT</span>
+                <span class="text-[10px] font-mono text-gold-300">Closed Hat [D]</span>
+              </button>
+              <button type="button" onpointerdown="playDrumSound('tom1')" id="pad-tom1" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold text-plum-900">HIGH TOM</span>
+                <span class="text-[10px] font-mono text-royal-700">Rack Tom 1 [F]</span>
+              </button>
+              <button type="button" onpointerdown="playDrumSound('tom2')" id="pad-tom2" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold text-plum-900">FLOOR TOM</span>
+                <span class="text-[10px] font-mono text-royal-700">Low Tom [G]</span>
+              </button>
+              <button type="button" onpointerdown="playDrumSound('crash')" id="pad-crash" class="h-24 rounded-2xl bg-gold-200 hover:bg-gold-300 border border-gold-400 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer touch-manipulation">
+                <span class="text-sm font-extrabold text-royal-900">CRASH</span>
+                <span class="text-[10px] font-mono text-royal-800">Cymbal [H]</span>
+              </button>
+            </div>
           </div>
+
+          <p id="drumStatusText" class="text-xs font-mono font-semibold text-royal-700 mt-4 text-center">
+            Tap any drum pad or press keys A, S, D, F, G, H on your keyboard
+          </p>
         </div>
 
         <!-- Right Card: Interactive 1-Octave Piano Keyboard Widget -->
         <div class="rounded-3xl bg-white border border-lavender-300 p-6 sm:p-7 shadow-lg flex flex-col justify-between">
-          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-            <div class="flex items-center gap-2.5">
-              <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shadow-sm">
-                <i data-lucide="piano" class="w-5 h-5"></i>
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shadow-sm">
+                  <i data-lucide="piano" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg font-bold text-plum-900">1-Octave Studio Keyboard</h3>
+                  <p class="text-xs text-plum-600">Play C Major notes or trigger a film score chord</p>
+                </div>
               </div>
-              <div>
-                <h3 class="font-serif text-lg font-bold text-plum-900">1-Octave Studio Keyboard</h3>
-                <p class="text-xs text-plum-600">Play C Major notes or trigger a film score chord</p>
-              </div>
-            </div>
-            <button onclick="playCinematicChord()" class="px-4 py-2 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all cursor-pointer">
-              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-gold-400"></i>
-              <span>Play Film Chord</span>
-            </button>
-          </div>
-
-          <!-- 1-Octave Piano with White & Black Keys -->
-          <div class="relative h-48 bg-plum-900 p-3 rounded-2xl shadow-inner select-none">
-            <!-- 8 White Keys -->
-            <div class="grid grid-cols-8 gap-1.5 h-full">
-              <button onclick="playPianoNote(261.63, 'C4 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>C4</span>
-                <span class="text-[9px] text-plum-600">Sa</span>
-              </button>
-              <button onclick="playPianoNote(293.66, 'D4 (Ri)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>D4</span>
-                <span class="text-[9px] text-plum-600">Ri</span>
-              </button>
-              <button onclick="playPianoNote(329.63, 'E4 (Ga)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>E4</span>
-                <span class="text-[9px] text-plum-600">Ga</span>
-              </button>
-              <button onclick="playPianoNote(349.23, 'F4 (Ma)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>F4</span>
-                <span class="text-[9px] text-plum-600">Ma</span>
-              </button>
-              <button onclick="playPianoNote(392.00, 'G4 (Pa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>G4</span>
-                <span class="text-[9px] text-plum-600">Pa</span>
-              </button>
-              <button onclick="playPianoNote(440.00, 'A4 (Da)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>A4</span>
-                <span class="text-[9px] text-plum-600">Da</span>
-              </button>
-              <button onclick="playPianoNote(493.88, 'B4 (Ni)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>B4</span>
-                <span class="text-[9px] text-plum-600">Ni</span>
-              </button>
-              <button onclick="playPianoNote(523.25, 'C5 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
-                <span>C5</span>
-                <span class="text-[9px] text-plum-600">Sa</span>
+              <button type="button" onclick="playCinematicChord()" class="px-4 py-2 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all cursor-pointer">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-gold-400"></i>
+                <span>Play Film Chord</span>
               </button>
             </div>
 
-            <!-- 5 Black Sharp/Flat Keys Overlay -->
-            <button onclick="playPianoNote(277.18, 'C#4')" aria-label="C sharp 4" class="absolute top-3 left-[10.5%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
-            <button onclick="playPianoNote(311.13, 'D#4')" aria-label="D sharp 4" class="absolute top-3 left-[22.8%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
-            <button onclick="playPianoNote(369.99, 'F#4')" aria-label="F sharp 4" class="absolute top-3 left-[47.2%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
-            <button onclick="playPianoNote(415.30, 'G#4')" aria-label="G sharp 4" class="absolute top-3 left-[59.4%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
-            <button onclick="playPianoNote(466.16, 'A#4')" aria-label="A sharp 4" class="absolute top-3 left-[71.6%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+            <!-- 1-Octave Piano with White & Black Keys -->
+            <div class="relative h-48 bg-plum-900 p-3 rounded-2xl shadow-inner select-none">
+              <!-- 8 White Keys -->
+              <div class="grid grid-cols-8 gap-1.5 h-full">
+                <button type="button" onpointerdown="playPianoNote(261.63, 'C4 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>C4</span>
+                  <span class="text-[9px] text-plum-600">Sa</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(293.66, 'D4 (Ri)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>D4</span>
+                  <span class="text-[9px] text-plum-600">Ri</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(329.63, 'E4 (Ga)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>E4</span>
+                  <span class="text-[9px] text-plum-600">Ga</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(349.23, 'F4 (Ma)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>F4</span>
+                  <span class="text-[9px] text-plum-600">Ma</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(392.00, 'G4 (Pa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>G4</span>
+                  <span class="text-[9px] text-plum-600">Pa</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(440.00, 'A4 (Da)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>A4</span>
+                  <span class="text-[9px] text-plum-600">Da</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(493.88, 'B4 (Ni)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>B4</span>
+                  <span class="text-[9px] text-plum-600">Ni</span>
+                </button>
+                <button type="button" onpointerdown="playPianoNote(523.25, 'C5 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer touch-manipulation">
+                  <span>C5</span>
+                  <span class="text-[9px] text-plum-600">Sa</span>
+                </button>
+              </div>
+
+              <!-- 5 Black Sharp/Flat Keys Overlay -->
+              <button type="button" onpointerdown="playPianoNote(277.18, 'C#4')" aria-label="C sharp 4" class="absolute top-3 left-[10.5%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer touch-manipulation"></button>
+              <button type="button" onpointerdown="playPianoNote(311.13, 'D#4')" aria-label="D sharp 4" class="absolute top-3 left-[22.8%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer touch-manipulation"></button>
+              <button type="button" onpointerdown="playPianoNote(369.99, 'F#4')" aria-label="F sharp 4" class="absolute top-3 left-[47.2%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer touch-manipulation"></button>
+              <button type="button" onpointerdown="playPianoNote(415.30, 'G#4')" aria-label="G sharp 4" class="absolute top-3 left-[59.4%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer touch-manipulation"></button>
+              <button type="button" onpointerdown="playPianoNote(466.16, 'A#4')" aria-label="A sharp 4" class="absolute top-3 left-[71.6%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer touch-manipulation"></button>
+            </div>
           </div>
 
-          <p id="synthStatusText" class="text-xs font-mono font-semibold text-royal-700 mt-3 text-center">
-            Click any key or drum pad above to audition live studio sound
+          <p id="synthStatusText" class="text-xs font-mono font-semibold text-royal-700 mt-4 text-center">
+            Click or tap any key or drum pad above to audition live studio sound
           </p>
         </div>
 
@@ -638,7 +685,7 @@
               <p class="text-sm text-lavender-200 mt-1">Music &amp; Creative Studio • Coimbatore</p>
             </div>
 
-            <!-- Phone & WhatsApp (Poster Bottom-Left Style) -->
+            <!-- Phone & WhatsApp -->
             <div class="p-4 rounded-2xl bg-royal-800/80 border border-gold-400/35 flex items-center gap-4">
               <div class="w-12 h-12 rounded-full bg-gold-400 text-royal-900 flex items-center justify-center shrink-0 shadow-md">
                 <i data-lucide="phone-call" class="w-6 h-6"></i>
@@ -651,7 +698,7 @@
               </div>
             </div>
 
-            <!-- Exact Poster Address (Poster Bottom-Right Style) -->
+            <!-- Exact Poster Address -->
             <div class="p-4 rounded-2xl bg-royal-800/80 border border-white/15 flex items-start gap-4">
               <div class="w-12 h-12 rounded-full bg-gold-400 text-royal-900 flex items-center justify-center shrink-0 shadow-md">
                 <i data-lucide="map-pin" class="w-6 h-6"></i>
@@ -763,7 +810,7 @@
           <a href="#courses" class="hover:text-gold-300">Drums &amp; Keyboard</a>
           <a href="#trinity" class="hover:text-gold-300">Trinity London Exams</a>
           <a href="#gallery" class="hover:text-gold-300">Studio Gallery</a>
-          <button onclick="openAdminPanel()" class="hover:text-gold-300 underline underline-offset-4 cursor-pointer">Gallery Admin</button>
+          <button type="button" onclick="openAdminPanel()" class="hover:text-gold-300 underline underline-offset-4 cursor-pointer">Gallery Admin</button>
           <a href="tel:+919500671323" class="px-3.5 py-1.5 rounded-full bg-gold-400 text-royal-900 font-extrabold">Ph: 9500671323</a>
         </div>
       </div>
@@ -776,37 +823,33 @@
   <!-- ==================== FULL-SCREEN GALLERY LIGHTBOX MODAL ==================== -->
   <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-900/85 backdrop-blur-md">
     <div class="relative w-full max-w-4xl rounded-3xl bg-white border-2 border-lavender-300 overflow-hidden shadow-2xl">
-      <!-- Top Bar -->
       <div class="flex items-center justify-between px-5 py-3.5 bg-lavender-100 border-b border-lavender-200">
         <div class="flex items-center gap-2.5">
           <span id="lbCategory" class="px-3 py-1 rounded-full bg-royal-700 text-white text-[11px] font-bold">Category</span>
           <span id="lbCounter" class="text-xs font-mono font-bold text-plum-600">1 / 6</span>
         </div>
-        <button onclick="closeLightbox()" aria-label="Close Lightbox" class="p-2 rounded-full bg-white text-plum-700 hover:bg-lavender-200 border border-lavender-300 transition-colors cursor-pointer">
+        <button type="button" onclick="closeLightbox()" aria-label="Close Lightbox" class="p-2 rounded-full bg-white text-plum-700 hover:bg-lavender-200 border border-lavender-300 transition-colors cursor-pointer">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
-      <!-- Image Display Stage -->
       <div class="relative bg-plum-900 flex items-center justify-center max-h-[65vh] overflow-hidden">
         <img id="lbImage" src="" alt="Gallery Preview" class="w-full max-h-[65vh] object-contain" />
 
-        <!-- Previous / Next Buttons -->
-        <button onclick="navigateLightbox(-1)" aria-label="Previous Photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-gold-400 text-plum-900 flex items-center justify-center shadow-lg transition-all cursor-pointer">
+        <button type="button" onclick="navigateLightbox(-1)" aria-label="Previous Photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-gold-400 text-plum-900 flex items-center justify-center shadow-lg transition-all cursor-pointer">
           <i data-lucide="chevron-left" class="w-5 h-5"></i>
         </button>
-        <button onclick="navigateLightbox(1)" aria-label="Next Photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-gold-400 text-plum-900 flex items-center justify-center shadow-lg transition-all cursor-pointer">
+        <button type="button" onclick="navigateLightbox(1)" aria-label="Next Photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-gold-400 text-plum-900 flex items-center justify-center shadow-lg transition-all cursor-pointer">
           <i data-lucide="chevron-right" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <!-- Caption Footer -->
       <div class="p-5 sm:p-6 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h3 id="lbTitle" class="font-serif text-xl font-bold text-plum-900">Photo Title</h3>
           <p id="lbCaption" class="text-sm text-plum-600 mt-1">Photo description</p>
         </div>
-        <button onclick="closeLightbox(); openEnrollModal('Free Demo Class — Inspired by Studio Gallery')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs shrink-0 shadow-sm cursor-pointer">
+        <button type="button" onclick="closeLightbox(); openEnrollModal('Free Demo Class — Inspired by Studio Gallery')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs shrink-0 shadow-sm cursor-pointer">
           Join Our Classes
         </button>
       </div>
@@ -817,7 +860,6 @@
   <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-plum-900/75 backdrop-blur-sm overflow-y-auto">
     <div class="relative w-full max-w-5xl rounded-3xl bg-white border-2 border-lavender-300 shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
       
-      <!-- Admin Top Header -->
       <div class="px-6 py-4 bg-royal-700 text-white flex items-center justify-between border-b-4 border-gold-400 shrink-0">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-xl bg-gold-400 text-royal-900 flex items-center justify-center font-extrabold shadow-sm">
@@ -829,10 +871,10 @@
           </div>
         </div>
         <div class="flex items-center gap-2">
-          <button id="adminLogoutBtn" onclick="logoutAdmin()" class="hidden px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-royal-900 text-gold-300 text-xs font-bold border border-white/15 cursor-pointer">
+          <button type="button" id="adminLogoutBtn" onclick="logoutAdmin()" class="hidden px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-royal-900 text-gold-300 text-xs font-bold border border-white/15 cursor-pointer">
             Lock Panel
           </button>
-          <button onclick="closeAdminPanel()" aria-label="Close Admin Panel" class="p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors cursor-pointer">
+          <button type="button" onclick="closeAdminPanel()" aria-label="Close Admin Panel" class="p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors cursor-pointer">
             <i data-lucide="x" class="w-5 h-5"></i>
           </button>
         </div>
@@ -864,10 +906,9 @@
       <!-- STEP 2: UNLOCKED GALLERY MANAGER DASHBOARD -->
       <div id="adminDashboardView" class="hidden overflow-y-auto p-5 sm:p-7 space-y-7">
         
-        <!-- Status Toast Banner -->
         <div id="adminToast" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs font-bold flex items-center justify-between">
           <span id="adminToastText">Gallery updated successfully!</span>
-          <button onclick="this.parentElement.classList.add('hidden')" class="text-emerald-700 hover:text-emerald-900 cursor-pointer">Dismiss</button>
+          <button type="button" onclick="this.parentElement.classList.add('hidden')" class="text-emerald-700 hover:text-emerald-900 cursor-pointer">Dismiss</button>
         </div>
 
         <div class="grid lg:grid-cols-12 gap-7">
@@ -876,13 +917,12 @@
           <div class="lg:col-span-5 rounded-2xl bg-lavender-50 border border-lavender-300 p-5 space-y-4 h-fit">
             <div class="flex items-center justify-between border-b border-lavender-200 pb-3">
               <h4 id="adminFormHeading" class="font-serif text-lg font-bold text-plum-900">Add New Gallery Photo</h4>
-              <button id="cancelEditBtn" onclick="resetAdminForm()" class="hidden text-xs font-bold text-royal-700 underline cursor-pointer">Cancel Edit</button>
+              <button type="button" id="cancelEditBtn" onclick="resetAdminForm()" class="hidden text-xs font-bold text-royal-700 underline cursor-pointer">Cancel Edit</button>
             </div>
 
             <form id="adminPhotoForm" onsubmit="saveGalleryPhoto(event)" class="space-y-3.5">
               <input type="hidden" id="editPhotoId" value="" />
 
-              <!-- File Upload Dropzone -->
               <div>
                 <label class="block text-xs font-bold text-plum-700 mb-1.5">Upload Photo File (JPG / PNG / WebP)</label>
                 <label for="photoFileInput" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-dashed border-royal-600/35 bg-white hover:bg-lavender-100/60 cursor-pointer transition-colors text-center">
@@ -893,13 +933,11 @@
                 </label>
               </div>
 
-              <!-- Or Image URL Input -->
               <div>
                 <label class="block text-xs font-bold text-plum-700 mb-1">Or Paste Image URL</label>
                 <input id="photoUrlInput" type="text" oninput="previewUrlInput(this.value)" placeholder="https://example.com/studio-photo.jpg" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-lavender-300 text-xs text-plum-900 focus:outline-none focus:border-royal-600" />
               </div>
 
-              <!-- Live Thumbnail Preview -->
               <div id="adminPreviewBox" class="hidden rounded-xl overflow-hidden border border-lavender-300 bg-white p-2">
                 <img id="adminPreviewImg" src="" alt="Preview" class="w-full h-36 object-cover rounded-lg" />
               </div>
@@ -968,7 +1006,7 @@
   <!-- ==================== LIGHT THEME ENROLLMENT MODAL ==================== -->
   <div id="enrollModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-900/60 backdrop-blur-sm">
     <div class="relative w-full max-w-lg rounded-3xl bg-white border-2 border-lavender-300 p-6 sm:p-8 shadow-2xl">
-      <button onclick="closeEnrollModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 transition-colors cursor-pointer">
+      <button type="button" onclick="closeEnrollModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 transition-colors cursor-pointer">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
 
@@ -1018,7 +1056,7 @@
         <p class="text-sm text-plum-700 max-w-sm mx-auto leading-relaxed">
           Thank you for choosing <strong class="text-royal-700">Feather Film Creations</strong>. Call or WhatsApp us anytime at <strong class="text-plum-900">9500671323</strong> to confirm your class slot.
         </p>
-        <button onclick="closeEnrollModal()" class="px-6 py-2.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white text-sm font-bold cursor-pointer">
+        <button type="button" onclick="closeEnrollModal()" class="px-6 py-2.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white text-sm font-bold cursor-pointer">
           Done
         </button>
       </div>
@@ -1028,7 +1066,7 @@
   <!-- ==================== LIGHT THEME SYLLABUS MODAL ==================== -->
   <div id="syllabusModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-900/60 backdrop-blur-sm">
     <div class="relative w-full max-w-lg rounded-3xl bg-white border-2 border-lavender-300 p-6 sm:p-8 shadow-2xl">
-      <button onclick="closeSyllabusModal()" aria-label="Close Syllabus" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 cursor-pointer">
+      <button type="button" onclick="closeSyllabusModal()" aria-label="Close Syllabus" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 cursor-pointer">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
       <span id="sylBadge" class="text-[11px] uppercase tracking-[0.2em] text-royal-700 font-extrabold">Course Outline</span>
@@ -1040,16 +1078,16 @@
         <ul id="sylTopics" class="space-y-2 text-xs text-plum-800"></ul>
       </div>
       <div class="mt-6 flex justify-end gap-3">
-        <button onclick="closeSyllabusModal()" class="px-4 py-2.5 rounded-xl bg-lavender-100 text-plum-700 text-xs font-bold hover:bg-lavender-200 cursor-pointer">Close</button>
-        <button id="sylEnrollBtn" class="px-5 py-2.5 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 text-xs font-extrabold shadow-sm cursor-pointer">Join This Class</button>
+        <button type="button" onclick="closeSyllabusModal()" class="px-4 py-2.5 rounded-xl bg-lavender-100 text-plum-700 text-xs font-bold hover:bg-lavender-200 cursor-pointer">Close</button>
+        <button type="button" id="sylEnrollBtn" class="px-5 py-2.5 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 text-xs font-extrabold shadow-sm cursor-pointer">Join This Class</button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== JAVASCRIPT: COURSES, TRINITY ROADMAP & WEB AUDIO ==================== -->
+  <!-- ==================== JAVASCRIPT: COURSES, TRINITY ROADMAP, GALLERY & WEB AUDIO ==================== -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
       renderCourses('all');
       selectTrinityLevel('foundation');
       initGallery();
@@ -1160,18 +1198,18 @@
             <p class="text-sm text-plum-600 leading-relaxed mb-5">${course.desc}</p>
           </div>
           <div class="pt-4 border-t border-lavender-200 flex items-center justify-between gap-3">
-            <button onclick="openSyllabusModal('${course.id}')" class="text-xs font-bold text-royal-700 hover:text-royal-900 inline-flex items-center gap-1 transition-colors cursor-pointer">
+            <button type="button" onclick="openSyllabusModal('${course.id}')" class="text-xs font-bold text-royal-700 hover:text-royal-900 inline-flex items-center gap-1 transition-colors cursor-pointer">
               <span>Syllabus &amp; Details</span>
               <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
             </button>
-            <button onclick="openEnrollModal('${course.title}')" class="px-4 py-2 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs shadow-sm transition-all cursor-pointer">
+            <button type="button" onclick="openEnrollModal('${course.title}')" class="px-4 py-2 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs shadow-sm transition-all cursor-pointer">
               Join Class
             </button>
           </div>
         </div>
       `).join('');
 
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
     }
 
     document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -1482,7 +1520,7 @@
         </div>
       `).join('');
 
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
     }
 
     // -------------------- LIGHTBOX VIEWER --------------------
@@ -1522,10 +1560,27 @@
 
     document.addEventListener('keydown', (e) => {
       const lbOpen = !document.getElementById('lightboxModal').classList.contains('hidden');
-      if (!lbOpen) return;
-      if (e.key === 'ArrowRight') navigateLightbox(1);
-      if (e.key === 'ArrowLeft') navigateLightbox(-1);
-      if (e.key === 'Escape') closeLightbox();
+      if (lbOpen) {
+        if (e.key === 'ArrowRight') navigateLightbox(1);
+        if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        if (e.key === 'Escape') closeLightbox();
+        return;
+      }
+
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      const drumKeyMap = {
+        a: 'kick',
+        s: 'snare',
+        d: 'hihat',
+        f: 'tom1',
+        g: 'tom2',
+        h: 'crash'
+      };
+      const padType = drumKeyMap[e.key.toLowerCase()];
+      if (padType) {
+        playDrumSound(padType);
+      }
     });
 
     // -------------------- ADMIN PANEL LOGIC --------------------
@@ -1547,7 +1602,7 @@
         document.getElementById('adminPinInput').value = '';
         setTimeout(() => document.getElementById('adminPinInput').focus(), 80);
       }
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
     }
 
     function closeAdminPanel() {
@@ -1578,7 +1633,7 @@
       document.getElementById('adminDashboardView').classList.remove('hidden');
       document.getElementById('adminLogoutBtn').classList.remove('hidden');
       renderAdminPhotoList();
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
     }
 
     function showAdminToast(msg) {
@@ -1595,7 +1650,6 @@
       reader.onload = function(evt) {
         const img = new Image();
         img.onload = function() {
-          // Resize & compress image via Canvas so localStorage holds many photos smoothly
           const maxDim = 900;
           let w = img.width;
           let h = img.height;
@@ -1781,23 +1835,23 @@
             <div class="text-[11px] text-plum-600 truncate">${photo.caption || 'No caption'}</div>
           </div>
           <div class="flex items-center gap-1 shrink-0">
-            <button onclick="moveGalleryPhoto(${idx}, -1)" title="Move Up" class="p-1.5 rounded-lg bg-white hover:bg-lavender-200 text-plum-700 border border-lavender-300 cursor-pointer">
+            <button type="button" onclick="moveGalleryPhoto(${idx}, -1)" title="Move Up" class="p-1.5 rounded-lg bg-white hover:bg-lavender-200 text-plum-700 border border-lavender-300 cursor-pointer">
               <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
             </button>
-            <button onclick="moveGalleryPhoto(${idx}, 1)" title="Move Down" class="p-1.5 rounded-lg bg-white hover:bg-lavender-200 text-plum-700 border border-lavender-300 cursor-pointer">
+            <button type="button" onclick="moveGalleryPhoto(${idx}, 1)" title="Move Down" class="p-1.5 rounded-lg bg-white hover:bg-lavender-200 text-plum-700 border border-lavender-300 cursor-pointer">
               <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
             </button>
-            <button onclick="editGalleryPhoto('${photo.id}')" title="Edit Photo" class="p-1.5 rounded-lg bg-gold-200 hover:bg-gold-300 text-royal-900 border border-gold-400 cursor-pointer">
+            <button type="button" onclick="editGalleryPhoto('${photo.id}')" title="Edit Photo" class="p-1.5 rounded-lg bg-gold-200 hover:bg-gold-300 text-royal-900 border border-gold-400 cursor-pointer">
               <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
             </button>
-            <button onclick="deleteGalleryPhoto('${photo.id}')" title="Delete Photo" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 cursor-pointer">
+            <button type="button" onclick="deleteGalleryPhoto('${photo.id}')" title="Delete Photo" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 cursor-pointer">
               <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
             </button>
           </div>
         </div>
       `).join('');
 
-      lucide.createIcons();
+      if (window.lucide) lucide.createIcons();
     }
 
     // -------------------- MODALS & WHATSAPP ENQUIRY HANDLERS --------------------
@@ -1904,6 +1958,19 @@
       const now = ctx.currentTime;
       flashPad(type);
 
+      const drumStatus = document.getElementById('drumStatusText');
+      if (drumStatus) {
+        const labels = {
+          kick: 'Kick (Bass Drum)',
+          snare: 'Snare Drum',
+          hihat: 'Closed Hi-Hat',
+          tom1: 'High Rack Tom',
+          tom2: 'Floor Tom',
+          crash: 'Crash Cymbal'
+        };
+        drumStatus.textContent = `Triggered: ${labels[type] || type.toUpperCase()}`;
+      }
+
       if (type === 'kick') {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
@@ -1956,15 +2023,24 @@
 
     function toggleMetronome() {
       const btnText = document.getElementById('metronomeBtnText');
+      const btn = document.getElementById('metronomeBtn');
       if (metronomeTimer) {
         clearInterval(metronomeTimer);
         metronomeTimer = null;
-        btnText.textContent = 'Metronome';
+        if (btnText) btnText.textContent = 'Metronome';
+        if (btn) {
+          btn.classList.remove('bg-royal-700', 'text-white');
+          btn.classList.add('bg-lavender-100', 'text-royal-700');
+        }
         return;
       }
       const ctx = getAudioCtx();
       metronomeBeat = 0;
-      btnText.textContent = 'Stop Click';
+      if (btnText) btnText.textContent = 'Stop Click';
+      if (btn) {
+        btn.classList.remove('bg-lavender-100', 'text-royal-700');
+        btn.classList.add('bg-royal-700', 'text-white');
+      }
       const click = () => {
         const now = ctx.currentTime;
         const osc = ctx.createOscillator();
@@ -1980,26 +2056,30 @@
         metronomeBeat++;
       };
       click();
-      metronomeTimer = setInterval(click, 500); // 120 BPM
+      metronomeTimer = setInterval(click, 500);
     }
 
     function toggleDrumGroove() {
       const btnText = document.getElementById('grooveBtnText');
-      const icon = document.getElementById('grooveIcon');
+      const iconWrap = document.getElementById('grooveIconWrap');
       if (grooveTimer) {
         clearInterval(grooveTimer);
         grooveTimer = null;
-        btnText.textContent = 'Play Beat';
-        icon.setAttribute('data-lucide', 'play');
-        lucide.createIcons();
+        if (btnText) btnText.textContent = 'Play Beat';
+        if (iconWrap) {
+          iconWrap.innerHTML = '<i data-lucide="play" class="w-3.5 h-3.5"></i>';
+          if (window.lucide) lucide.createIcons();
+        }
         return;
       }
 
       getAudioCtx();
       grooveStep = 0;
-      btnText.textContent = 'Stop Beat';
-      icon.setAttribute('data-lucide', 'square');
-      lucide.createIcons();
+      if (btnText) btnText.textContent = 'Stop Beat';
+      if (iconWrap) {
+        iconWrap.innerHTML = '<i data-lucide="square" class="w-3.5 h-3.5"></i>';
+        if (window.lucide) lucide.createIcons();
+      }
 
       const runStep = () => {
         const s = grooveStep % 8;
@@ -2049,7 +2129,7 @@
     }
 
     function playCinematicChord() {
-      const notes = [261.63, 329.63, 392.00, 493.88]; // Cmaj7 lush chord
+      const notes = [261.63, 329.63, 392.00, 493.88];
       notes.forEach((f, idx) => {
         setTimeout(() => playPianoNote(f, null), idx * 55);
       });
