@@ -116,11 +116,11 @@
   <!-- ==================== STICKY LIGHT NAVIGATION BAR ==================== -->
   <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-lavender-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+      <div class="flex items-center justify-between h-20 gap-3">
         <!-- Brand Logo (Poster Feather + Film Reel Emblem) -->
-        <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
-          <div class="w-12 h-12 rounded-2xl bg-lavender-100 border-2 border-royal-600/25 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-            <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <a href="#" class="flex items-center gap-3 shrink-0 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-lavender-100 border-2 border-royal-600/25 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform shrink-0">
+            <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" aria-hidden="true">
               <!-- Film Reel Circle (Right) -->
               <circle cx="42" cy="36" r="14" fill="#5B1377"/>
               <circle cx="42" cy="36" r="3" fill="#FFFFFF"/>
@@ -134,47 +134,51 @@
               <path d="M14 54L38 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
             </svg>
           </div>
-          <div>
-            <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-plum-900 block leading-none">Feather Film Creations</span>
-            <span class="text-[11px] uppercase tracking-[0.22em] text-royal-700 font-bold mt-1 block">Music &amp; Creative Studio</span>
+          <div class="whitespace-nowrap">
+            <span class="font-serif text-lg xl:text-xl font-bold tracking-tight text-plum-900 block leading-none">Feather Film Creations</span>
+            <span class="text-[10px] uppercase tracking-[0.18em] text-royal-700 font-bold mt-1 block">Music &amp; Creative Studio</span>
           </div>
         </a>
 
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-plum-700">
-          <a href="#courses" class="hover:text-royal-700 transition-colors">Classes</a>
-          <a href="#trinity" class="hover:text-royal-700 transition-colors">Trinity Exams</a>
-          <a href="#gallery" class="hover:text-royal-700 transition-colors">Studio Gallery</a>
-          <a href="#studio-lab" class="hover:text-royal-700 transition-colors">Drum &amp; Keys</a>
-          <a href="#contact" class="hover:text-royal-700 transition-colors">Contact</a>
+        <!-- Desktop Navigation Links (Centered Soft-Lavender Pill Bar) -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-0.5 xl:gap-1 bg-lavender-50/90 border border-lavender-200/90 px-2 py-1.5 rounded-full shadow-2xs">
+          <a href="#courses" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Classes</a>
+          <a href="#trinity" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Trinity Exams</a>
+          <a href="#timings" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Batch Timings</a>
+          <a href="#gallery" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Gallery</a>
+          <a href="#testimonials" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Reviews</a>
+          <a href="#studio-lab" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Studio Lab</a>
+          <a href="#contact" class="whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-plum-700 hover:text-royal-700 hover:bg-white transition-all">Contact</a>
         </nav>
 
         <!-- Action Buttons -->
-        <div class="hidden md:flex items-center gap-3">
-          <a href="tel:+919500671323" class="px-4 py-2.5 rounded-full bg-lavender-100 hover:bg-lavender-200 text-royal-700 border border-royal-600/20 text-xs font-bold flex items-center gap-2 transition-colors">
-            <i data-lucide="phone" class="w-3.5 h-3.5 text-royal-700"></i>
-            <span>9500671323</span>
+        <div class="hidden lg:flex items-center gap-2.5 shrink-0">
+          <a href="tel:+919500671323" title="Call 9500671323" class="whitespace-nowrap px-3 xl:px-4 py-2 rounded-full bg-lavender-100 hover:bg-lavender-200 text-royal-700 border border-royal-600/20 text-xs font-bold flex items-center gap-1.5 transition-colors">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-royal-700 shrink-0"></i>
+            <span class="hidden xl:inline">9500671323</span>
           </a>
-          <button type="button" onclick="openEnrollModal('Free Demo Class Inquiry')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs sm:text-sm shadow-md shadow-gold-400/35 border border-gold-500/40 transition-all transform hover:-translate-y-0.5 cursor-pointer">
-            Join Our Classes
+          <button type="button" onclick="openEnrollModal('Free Demo Class Inquiry')" class="whitespace-nowrap px-4 xl:px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs xl:text-sm shadow-md shadow-gold-400/35 border border-gold-500/40 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+            Join Classes
           </button>
         </div>
 
-        <!-- Mobile Menu Button -->
-        <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-lavender-100 text-royal-700 hover:bg-lavender-200 border border-lavender-300">
+        <!-- Mobile & Tablet Menu Button -->
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-lavender-100 text-royal-700 hover:bg-lavender-200 border border-lavender-300 shrink-0">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Dropdown Navigation -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-lavender-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
-      <a href="#courses" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Classes &amp; Programs</a>
-      <a href="#trinity" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Trinity London Grade Exams</a>
-      <a href="#gallery" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Studio Gallery</a>
-      <a href="#studio-lab" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Interactive Drum &amp; Keys Lab</a>
-      <a href="#contact" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Location &amp; Contact</a>
-      <div class="pt-2 grid grid-cols-2 gap-3">
+    <!-- Mobile & Tablet Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-lavender-200 px-4 pt-3 pb-6 space-y-1.5 shadow-lg">
+      <a href="#courses" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Classes</a>
+      <a href="#trinity" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Trinity London Grade Exams</a>
+      <a href="#timings" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Batch Timings</a>
+      <a href="#gallery" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Studio Gallery</a>
+      <a href="#testimonials" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Student Reviews</a>
+      <a href="#studio-lab" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Interactive Drum &amp; Keys Lab</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block py-2.5 px-3.5 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold text-sm">Location &amp; Contact</a>
+      <div class="pt-3 grid grid-cols-2 gap-3">
         <a href="tel:+919500671323" class="py-3 rounded-xl bg-lavender-100 border border-royal-600/20 text-royal-700 font-bold text-xs flex items-center justify-center gap-1.5">
           <i data-lucide="phone" class="w-4 h-4"></i> Call 9500671323
         </a>
@@ -473,6 +477,58 @@
     </div>
   </section>
 
+  <!-- ==================== BATCH TIMINGS & WEEKLY SCHEDULE SECTION ==================== -->
+  <section id="timings" class="py-20 bg-white border-t border-lavender-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Flexible Studio &amp; Online Batches</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mt-2">Batch Timings &amp; Weekly Schedule</h2>
+          <p class="text-sm text-plum-600 mt-2 max-w-2xl">
+            Choose from convenient after-school weekday batches, intensive weekend sessions in Ramnagar, Coimbatore, or 1-on-1 live online slots.
+          </p>
+        </div>
+
+        <!-- Timing Filter Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-tfilter="all" onclick="setTimingFilter('all')" class="tfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
+            All Batches
+          </button>
+          <button type="button" data-tfilter="weekday" onclick="setTimingFilter('weekday')" class="tfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Weekday Evening
+          </button>
+          <button type="button" data-tfilter="weekend" onclick="setTimingFilter('weekend')" class="tfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Weekend Special
+          </button>
+          <button type="button" data-tfilter="online" onclick="setTimingFilter('online')" class="tfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Live Online 1-on-1
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Batch Timings Grid -->
+      <div id="timingsGrid" class="grid md:grid-cols-2 gap-7">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Studio Holiday / Custom Slot Note -->
+      <div class="mt-8 rounded-2xl bg-lavender-50 border border-lavender-300 p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-xl bg-gold-400 text-royal-900 flex items-center justify-center shrink-0 shadow-sm">
+            <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs sm:text-sm font-extrabold text-plum-900">Need a Custom Slot or Summer Crash Batch?</div>
+            <div class="text-xs text-plum-600">We also arrange special morning &amp; holiday batches for school students and working professionals.</div>
+          </div>
+        </div>
+        <button type="button" onclick="openEnrollModal('Custom Batch Timing Request')" class="px-5 py-2.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-xs shrink-0 shadow-sm transition-colors cursor-pointer">
+          Request Custom Slot
+        </button>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== STUDIO GALLERY SECTION ==================== -->
   <section id="gallery" class="py-20 bg-lavender-50 border-t border-lavender-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -515,6 +571,62 @@
 
       <!-- Dynamic Photo Grid -->
       <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STUDENT & PARENT TESTIMONIALS SECTION ==================== -->
+  <section id="testimonials" class="py-20 bg-white border-t border-lavender-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header + 4.9/5 Studio Rating Summary Badge -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Voices of Feather Film Creations</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mt-2">Student &amp; Parent Testimonials</h2>
+          <p class="text-sm text-plum-600 mt-2 max-w-xl">
+            Hear from our Coimbatore studio learners, Trinity London grade exam achievers, and live online drum students.
+          </p>
+        </div>
+
+        <!-- 4.9/5 Rating Summary Card -->
+        <div class="inline-flex items-center gap-4 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-lavender-100 to-gold-200/50 border border-gold-400 shadow-sm">
+          <div class="text-center">
+            <div class="font-serif text-2xl sm:text-3xl font-extrabold text-royal-800 leading-none">4.9<span class="text-base text-plum-600">/5</span></div>
+            <div class="flex items-center gap-0.5 text-gold-500 mt-1">
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-gold-400 text-gold-500"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-gold-400 text-gold-500"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-gold-400 text-gold-500"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-gold-400 text-gold-500"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-gold-400 text-gold-500"></i>
+            </div>
+          </div>
+          <div class="h-9 w-px bg-royal-700/15"></div>
+          <div>
+            <div class="text-xs font-extrabold text-plum-900">Coimbatore's Trusted Studio</div>
+            <div class="text-[11px] font-semibold text-royal-700">100% Trinity Exam Pass Record</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials Filter Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8">
+        <button type="button" data-rfilter="all" onclick="setReviewFilter('all')" class="rfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
+          All Reviews (6)
+        </button>
+        <button type="button" data-rfilter="Drums & Online" onclick="setReviewFilter('Drums & Online')" class="rfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          Drums &amp; Online
+        </button>
+        <button type="button" data-rfilter="Keyboard & Trinity" onclick="setReviewFilter('Keyboard & Trinity')" class="rfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          Keyboard &amp; Trinity
+        </button>
+        <button type="button" data-rfilter="Composing & Editing" onclick="setReviewFilter('Composing & Editing')" class="rfilter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-lavender-50 text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+          Composing &amp; Editing
+        </button>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div id="testimonialsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
         <!-- Populated dynamically via JS -->
       </div>
     </div>
@@ -809,7 +921,9 @@
         <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-semibold text-lavender-100">
           <a href="#courses" class="hover:text-gold-300">Drums &amp; Keyboard</a>
           <a href="#trinity" class="hover:text-gold-300">Trinity London Exams</a>
+          <a href="#timings" class="hover:text-gold-300">Batch Timings</a>
           <a href="#gallery" class="hover:text-gold-300">Studio Gallery</a>
+          <a href="#testimonials" class="hover:text-gold-300">Reviews</a>
           <button type="button" onclick="openAdminPanel()" class="hover:text-gold-300 underline underline-offset-4 cursor-pointer">Gallery Admin</button>
           <a href="tel:+919500671323" class="px-3.5 py-1.5 rounded-full bg-gold-400 text-royal-900 font-extrabold">Ph: 9500671323</a>
         </div>
@@ -897,10 +1011,6 @@
             Unlock Gallery Manager
           </button>
         </form>
-
-        <div class="p-3 rounded-xl bg-gold-200/60 border border-gold-400 text-[11px] text-royal-900 font-semibold">
-          Default Studio Admin PIN: <span class="font-mono font-extrabold bg-white px-2 py-0.5 rounded border border-gold-400">1234</span> (You can change this PIN inside the dashboard)
-        </div>
       </div>
 
       <!-- STEP 2: UNLOCKED GALLERY MANAGER DASHBOARD -->
@@ -1090,7 +1200,9 @@
       if (window.lucide) lucide.createIcons();
       renderCourses('all');
       selectTrinityLevel('foundation');
+      renderTimings('all');
       initGallery();
+      renderTestimonials('all');
     });
 
     // -------------------- MOBILE NAVIGATION --------------------
@@ -1275,6 +1387,281 @@
           ${data.points.map(p => `<li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-royal-700 mt-1.5 shrink-0"></span><span>${p}</span></li>`).join('')}
         </ul>
       `;
+    }
+
+    // -------------------- BATCH TIMINGS & WEEKLY SCHEDULE --------------------
+    const batchTimingsData = [
+      {
+        id: 'batch-drums-studio',
+        categories: ['weekday', 'weekend'],
+        badge: 'In-Studio Coimbatore',
+        title: 'Drums Classes (Acoustic & Electronic)',
+        icon: 'disc',
+        location: 'No. 28, Desabandhu Street, Ramnagar',
+        schedules: [
+          {
+            type: 'weekday',
+            days: 'Tue – Fri (Weekday Evening)',
+            slots: ['4:30 PM – 5:30 PM', '5:30 PM – 6:30 PM', '6:30 PM – 7:30 PM']
+          },
+          {
+            type: 'weekend',
+            days: 'Sat – Sun (Weekend Special)',
+            slots: ['9:30 AM – 11:00 AM', '11:00 AM – 12:30 PM', '4:00 PM – 5:30 PM']
+          }
+        ]
+      },
+      {
+        id: 'batch-online-drums',
+        categories: ['online', 'weekday', 'weekend'],
+        badge: 'Online Drums Classes Also Available',
+        title: 'Online Drums Classes (Live 1-on-1)',
+        icon: 'laptop',
+        location: 'Zoom / Google Meet Multi-Camera Setup',
+        highlight: true,
+        schedules: [
+          {
+            type: 'online',
+            days: 'Mon – Sun (Morning IST)',
+            slots: ['7:00 AM – 8:00 AM', '8:00 AM – 9:00 AM']
+          },
+          {
+            type: 'online',
+            days: 'Mon – Sun (Evening IST)',
+            slots: ['6:00 PM – 7:00 PM', '7:00 PM – 8:00 PM', '8:00 PM – 9:00 PM']
+          }
+        ]
+      },
+      {
+        id: 'batch-keyboard-trinity',
+        categories: ['weekday', 'weekend'],
+        badge: 'Trinity Grade Exam Track',
+        title: 'Keyboard Classes & Trinity Grade Prep',
+        icon: 'piano',
+        location: 'Ramnagar Studio & Live Online',
+        schedules: [
+          {
+            type: 'weekday',
+            days: 'Mon – Fri (Weekday Evening)',
+            slots: ['4:30 PM – 5:30 PM', '5:30 PM – 6:30 PM']
+          },
+          {
+            type: 'weekend',
+            days: 'Sat – Sun (Weekend Special)',
+            slots: ['10:00 AM – 11:30 AM', '11:30 AM – 1:00 PM', '3:30 PM – 5:30 PM']
+          }
+        ]
+      },
+      {
+        id: 'batch-composing-editing',
+        categories: ['weekday', 'weekend'],
+        badge: 'Creative Production Suite',
+        title: 'Music Composing & Video Editing',
+        icon: 'clapperboard',
+        location: 'Feather Film Creations Studio Desk',
+        schedules: [
+          {
+            type: 'weekday',
+            days: 'Tue & Thu (Studio Sessions)',
+            slots: ['6:00 PM – 7:30 PM']
+          },
+          {
+            type: 'weekend',
+            days: 'Sat – Sun (Workshop Batches)',
+            slots: ['2:00 PM – 4:30 PM']
+          }
+        ]
+      }
+    ];
+
+    function setTimingFilter(filter) {
+      document.querySelectorAll('.tfilter-btn').forEach(btn => {
+        if (btn.dataset.tfilter === filter) {
+          btn.classList.remove('bg-lavender-50', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+          btn.classList.add('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+          btn.classList.add('bg-lavender-50', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+        }
+      });
+      renderTimings(filter);
+    }
+
+    function renderTimings(filter) {
+      const grid = document.getElementById('timingsGrid');
+      const items = filter === 'all'
+        ? batchTimingsData
+        : batchTimingsData.filter(b => b.categories.includes(filter));
+
+      grid.innerHTML = items.map(batch => {
+        const visibleSchedules = filter === 'all'
+          ? batch.schedules
+          : batch.schedules.filter(s => s.type === filter || (filter === 'online' && batch.categories.includes('online')));
+
+        return `
+          <div class="rounded-3xl bg-white border ${batch.highlight ? 'border-gold-400 ring-2 ring-gold-300/40' : 'border-lavender-300'} p-6 shadow-md flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-4">
+                <div>
+                  <span class="inline-block text-[11px] font-extrabold px-3 py-1 rounded-full ${batch.highlight ? 'bg-gold-400 text-royal-900' : 'bg-lavender-100 text-royal-700'} mb-2">
+                    ${batch.badge}
+                  </span>
+                  <h3 class="font-serif text-xl font-bold text-plum-900">${batch.title}</h3>
+                  <p class="text-xs text-plum-600 mt-0.5 flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-royal-700 shrink-0"></i>
+                    <span>${batch.location}</span>
+                  </p>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shrink-0 shadow-sm">
+                  <i data-lucide="${batch.icon}" class="w-5 h-5"></i>
+                </div>
+              </div>
+
+              <div class="space-y-3.5 mt-4">
+                ${visibleSchedules.map(sch => `
+                  <div class="p-4 rounded-2xl bg-lavender-50 border border-lavender-200">
+                    <div class="text-xs font-extrabold text-royal-800 mb-2 flex items-center gap-1.5">
+                      <i data-lucide="clock" class="w-3.5 h-3.5 text-royal-700"></i>
+                      <span>${sch.days}</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                      ${sch.slots.map(slot => `
+                        <button type="button" onclick="openEnrollModal('${batch.title} — ${sch.days} (${slot})')" class="group px-3 py-1.5 rounded-xl bg-white hover:bg-gold-400 text-plum-900 hover:text-royal-900 border border-lavender-300 hover:border-gold-500 text-xs font-bold transition-all shadow-2xs flex items-center gap-1.5 cursor-pointer">
+                          <span>${slot}</span>
+                          <span class="text-[10px] font-extrabold text-royal-700 group-hover:text-royal-900">• Book</span>
+                        </button>
+                      `).join('')}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="pt-4 mt-5 border-t border-lavender-200 flex items-center justify-between gap-3">
+              <span class="text-[11px] font-semibold text-plum-600">Small batch size • Individual attention</span>
+              <button type="button" onclick="openEnrollModal('${batch.title} — Batch Slot Reservation')" class="px-4 py-2 rounded-xl bg-royal-700 hover:bg-royal-600 text-white font-bold text-xs shadow-sm transition-colors cursor-pointer">
+                Reserve Batch Slot
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // -------------------- STUDENT & PARENT TESTIMONIALS --------------------
+    const testimonialsData = [
+      {
+        id: 'rev-1',
+        category: 'Drums & Online',
+        name: 'R. Karthikeyan',
+        role: 'Trinity Grade 4 Drums — Distinction',
+        location: 'Ramnagar, Coimbatore',
+        initials: 'RK',
+        quote: 'Joining Feather Film Creations transformed my rhythm and stick control. Sir breaks down complex Trinity Grade 4 drum grooves into simple, playable steps and prepares us with mock exams.'
+      },
+      {
+        id: 'rev-2',
+        category: 'Keyboard & Trinity',
+        name: 'Meenakshi Sundaram',
+        role: 'Parent of Grade 2 Keyboard Student',
+        location: 'RS Puram, Coimbatore',
+        initials: 'MS',
+        quote: 'My 9-year-old daughter loves her weekend keyboard classes here. The teachers are very patient, and she cleared her Trinity London Grade 2 exam with confidence in her very first attempt.'
+      },
+      {
+        id: 'rev-3',
+        category: 'Drums & Online',
+        name: 'Pranav Krishnan',
+        role: 'Live 1-on-1 Online Drums Student',
+        location: 'Bengaluru (Online Batch)',
+        initials: 'PK',
+        quote: 'The multi-camera setup for Online Drums Classes feels just like sitting inside the Coimbatore studio. Clear overhead and foot-pedal views helped me master double-stroke fills from home.'
+      },
+      {
+        id: 'rev-4',
+        category: 'Composing & Editing',
+        name: 'Divya Darshini',
+        role: 'Music Composing & DAW Student',
+        location: 'Gandhipuram, Coimbatore',
+        initials: 'DD',
+        quote: 'I always wanted to compose background scores for short films. At Feather Film Creations, I learned chord progressions, DAW layering, and how to score real visual scenes from scratch.'
+      },
+      {
+        id: 'rev-5',
+        category: 'Composing & Editing',
+        name: 'Vigneshwaran M.',
+        role: 'Video Editing Weekend Batch',
+        location: 'Saibaba Colony, Coimbatore',
+        initials: 'VM',
+        quote: 'The Video Editing classes taught me beat-synced cuts, pacing, and clean audio-video synchronization. I edited my first independent music video reel right inside the studio!'
+      },
+      {
+        id: 'rev-6',
+        category: 'Keyboard & Trinity',
+        name: 'Aarav S.',
+        role: 'Summer Camp Drums & Keyboard Batch',
+        location: 'Peelamedu, Coimbatore',
+        initials: 'AS',
+        quote: 'The Summer Classes batch was the best part of my holidays! I learned to play both basic drum beats and film melodies on the keyboard, and now I am continuing for Trinity Grade 1.'
+      }
+    ];
+
+    function setReviewFilter(category) {
+      document.querySelectorAll('.rfilter-btn').forEach(btn => {
+        if (btn.dataset.rfilter === category) {
+          btn.classList.remove('bg-lavender-50', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+          btn.classList.add('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+          btn.classList.add('bg-lavender-50', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+        }
+      });
+      renderTestimonials(category);
+    }
+
+    function renderTestimonials(category) {
+      const grid = document.getElementById('testimonialsGrid');
+      const items = category === 'all'
+        ? testimonialsData
+        : testimonialsData.filter(r => r.category === category);
+
+      grid.innerHTML = items.map(rev => `
+        <div class="rounded-3xl bg-lavender-50/70 border border-lavender-300 p-6 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-royal-600/40 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-0.5 text-gold-500">
+                <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-500"></i>
+              </div>
+              <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-white text-royal-700 border border-lavender-300">
+                ${rev.category}
+              </span>
+            </div>
+
+            <p class="text-sm text-plum-800 leading-relaxed italic">
+              "${rev.quote}"
+            </p>
+          </div>
+
+          <div class="pt-4 mt-5 border-t border-lavender-200 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-royal-700 text-gold-300 font-serif font-extrabold text-xs flex items-center justify-center shrink-0 shadow-xs">
+              ${rev.initials}
+            </div>
+            <div class="min-w-0">
+              <div class="font-serif font-bold text-sm text-plum-900 truncate">${rev.name}</div>
+              <div class="text-[11px] font-bold text-royal-700 truncate">${rev.role}</div>
+              <div class="text-[10px] text-plum-600 truncate">${rev.location}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
     }
 
     // -------------------- STUDIO GALLERY & ADMIN PANEL ENGINE --------------------
