@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feather Film Creations — Music &amp; Creative Studio | Coimbatore</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter, Playfair Display & Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            script: ['Great Vibes', 'cursive'],
+          },
+          colors: {
+            lavender: {
+              50: '#FBF8FE',
+              100: '#F5EEFA',
+              200: '#EADBF5',
+              300: '#D8BBEB',
+            },
+            royal: {
+              500: '#8A28B0',
+              600: '#721C94',
+              700: '#5B1377',
+              800: '#450C5C',
+              900: '#2E073E',
+            },
+            plum: {
+              900: '#1E0D29',
+              700: '#3D234E',
+              600: '#583A6C',
+            },
+            gold: {
+              200: '#FEF0B8',
+              300: '#FCE17D',
+              400: '#F9C835',
+              500: '#EAB308',
+              600: '#CA8A04',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5EEFA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #721C94;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #5B1377;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-9px) rotate(3deg); }
+    }
+    .float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .poster-hero-bg {
+      background: radial-gradient(circle at 18% 15%, #EADBF5 0%, #F5EEFA 38%, #FFFFFF 82%);
+    }
+
+    .brush-ribbon {
+      background: linear-gradient(90deg, #450C5C 0%, #721C94 50%, #450C5C 100%);
+      border-radius: 9999px 18px 9999px 18px;
+      box-shadow: 0 10px 25px -5px rgba(91, 19, 119, 0.35);
+    }
+
+    @media (max-width: 360px) {
+      #navbar .h-20 {
+        height: 4.5rem;
+      }
+
+      #navbar a.group {
+        gap: 0.5rem;
+        min-width: 0;
+      }
+
+      #navbar a.group > div:first-child {
+        width: 2.5rem;
+        height: 2.5rem;
+        flex-shrink: 0;
+      }
+
+      #navbar a.group > div:first-child svg {
+        width: 2rem;
+        height: 2rem;
+      }
+
+      #navbar a.group > div:last-child {
+        min-width: 0;
+      }
+
+      #navbar a.group > div:last-child span:first-child {
+        font-size: 1rem;
+        line-height: 1.05;
+      }
+
+      #navbar a.group > div:last-child span:last-child {
+        font-size: 0.55rem;
+        letter-spacing: 0.12em;
+      }
+
+      #contact .max-w-7xl {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+      }
+
+      #contact .rounded-3xl {
+        padding: 1.25rem;
+      }
+
+      #studio-lab .grid.grid-cols-3,
+      #studio-lab .grid.grid-cols-8 {
+        gap: 0.375rem;
+      }
+
+      #trinityLevelTabs {
+        gap: 0.375rem;
+      }
+
+      #trinityLevelTabs button {
+        padding-left: 0.375rem;
+        padding-right: 0.375rem;
+      }
+    }
+
+    @media (max-width: 1023px) {
+      #navbar .h-20 {
+        height: 4.5rem;
+      }
+
+      #courses,
+      #trinity,
+      #studio-lab,
+      #contact {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+      }
+
+      #trinity > div > div,
+      #studio-lab .grid,
+      #contact .grid {
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 767px) {
+      body {
+        overflow-x: hidden;
+      }
+
+      button {
+        min-height: 44px;
+      }
+
+      #courses a,
+      #trinity a,
+      #studio-lab a,
+      #contact a,
+      footer a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #courses,
+      #trinity,
+      #studio-lab,
+      #contact {
+        padding-top: 3.25rem;
+        padding-bottom: 3.25rem;
+      }
+
+      #courses .mb-12,
+      #studio-lab .mb-12 {
+        margin-bottom: 1.75rem;
+      }
+
+      #trinity > div > div {
+        padding: 1.25rem;
+        border-radius: 1.25rem;
+      }
+
+      #trinityLevelTabs button {
+        min-height: 2.75rem;
+        line-height: 1.15;
+      }
+
+      #studio-lab .rounded-3xl,
+      #contact .rounded-3xl,
+      #enrollModal .rounded-3xl,
+      #syllabusModal .rounded-3xl {
+        border-radius: 1.25rem;
+      }
+
+      #studio-lab [id$="ToggleBtn"],
+      #studio-lab #grooveToggleBtn {
+        min-height: 2.75rem;
+      }
+
+      #studio-lab .grid.grid-cols-3 button,
+      #studio-lab .relative.h-48 button {
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      #studio-lab .relative.h-48 {
+        height: 12.5rem;
+      }
+
+      #inlineContactForm input,
+      #inlineContactForm select,
+      #inlineContactForm textarea,
+      #enrollModal input,
+      #enrollModal select {
+        font-size: 16px;
+      }
+
+      #enrollModal,
+      #syllabusModal {
+        align-items: flex-end;
+        padding: 0;
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+
+      #enrollModal > div,
+      #syllabusModal > div {
+        max-height: calc(100dvh - 1rem);
+        width: 100%;
+        border-radius: 1.25rem 1.25rem 0 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #navbar a.group {
+        gap: 0.5rem;
+        min-width: 0;
+      }
+
+      #navbar a.group > div:first-child {
+        width: 2.5rem;
+        height: 2.5rem;
+        flex-shrink: 0;
+      }
+
+      #navbar a.group > div:first-child svg {
+        width: 2rem;
+        height: 2rem;
+      }
+
+      #navbar a.group > div:last-child span:first-child {
+        font-size: 1rem;
+        line-height: 1.05;
+      }
+
+      #navbar a.group > div:last-child span:last-child {
+        font-size: 0.5rem;
+        letter-spacing: 0.12em;
+      }
+
+      .poster-hero-bg {
+        padding-top: 2.25rem;
+        padding-bottom: 3.25rem;
+      }
+
+      .poster-hero-bg h1 {
+        font-size: 2.15rem;
+      }
+
+      .poster-hero-bg .brush-ribbon {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+
+      #studio-lab .grid.grid-cols-3 {
+        gap: 0.375rem;
+      }
+
+      #studio-lab .grid.grid-cols-3 button {
+        height: 5.25rem;
+      }
+
+      #studio-lab .grid.grid-cols-3 button span:first-child {
+        font-size: 0.75rem;
+      }
+
+      #studio-lab .grid.grid-cols-8 {
+        gap: 0.25rem;
+      }
+
+      #studio-lab .grid.grid-cols-8 button {
+        font-size: 0.625rem;
+      }
+
+      #contact .lg\:col-span-5,
+      #contact .lg\:col-span-7 {
+        padding: 1.25rem;
+      }
+
+      #inlineContactForm .flex.flex-col.sm\:flex-row button,
+      #contact .flex.flex-wrap.gap-3 a {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="bg-white text-plum-900 font-sans antialiased selection:bg-gold-400/40 selection:text-royal-800 overflow-x-hidden">
+
+  <!-- ==================== TOP ANNOUNCEMENT STRIP ==================== -->
+  <div class="bg-royal-700 text-white text-xs py-2 px-4 border-b border-gold-400/40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-gold-400 text-royal-900 font-extrabold text-[10px] uppercase tracking-wider shadow-sm">
+          <i data-lucide="wifi" class="w-3 h-3"></i> Live Online
+        </span>
+        <span class="font-medium text-lavender-100">Online Drums Classes Also Available • Training for Trinity London Grade Exams</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919500671323" class="inline-flex items-center gap-1.5 text-gold-300 hover:text-white font-bold transition-colors">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+          <span>9500671323</span>
+        </a>
+        <span class="hidden sm:inline text-lavender-300">|</span>
+        <span class="hidden sm:inline text-lavender-100">Ramnagar, Coimbatore – 641009</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY LIGHT NAVIGATION BAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-lavender-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo (Poster Feather + Film Reel Emblem) -->
+        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-12 h-12 rounded-2xl bg-lavender-100 border-2 border-royal-600/25 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+            <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none">
+              <!-- Film Reel Circle (Right) -->
+              <circle cx="42" cy="36" r="14" fill="#5B1377"/>
+              <circle cx="42" cy="36" r="3" fill="#FFFFFF"/>
+              <circle cx="42" cy="27.5" r="2.2" fill="#FFFFFF"/>
+              <circle cx="42" cy="44.5" r="2.2" fill="#FFFFFF"/>
+              <circle cx="33.5" cy="36" r="2.2" fill="#FFFFFF"/>
+              <circle cx="50.5" cy="36" r="2.2" fill="#FFFFFF"/>
+              <!-- Black & Purple Quill Feather (Left/Center) -->
+              <path d="M16 49C17 32 27 16 43 9C35 19 25 32 19 46L16 49Z" fill="#180822"/>
+              <path d="M19 46C27 36 37 25 43 9C42 22 36 35 23 43L19 46Z" fill="#721C94"/>
+              <path d="M14 54L38 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-plum-900 block leading-none">Feather Film Creations</span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-royal-700 font-bold mt-1 block">Music &amp; Creative Studio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-plum-700">
+          <a href="#courses" class="hover:text-royal-700 transition-colors">Classes &amp; Programs</a>
+          <a href="#trinity" class="hover:text-royal-700 transition-colors">Trinity London Exams</a>
+          <a href="#studio-lab" class="hover:text-royal-700 transition-colors">Interactive Drum &amp; Keys</a>
+          <a href="#contact" class="hover:text-royal-700 transition-colors">Coimbatore Studio</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="tel:+919500671323" class="px-4 py-2.5 rounded-full bg-lavender-100 hover:bg-lavender-200 text-royal-700 border border-royal-600/20 text-xs font-bold flex items-center gap-2 transition-colors">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-royal-700"></i>
+            <span>9500671323</span>
+          </a>
+          <button onclick="openEnrollModal('Free Demo Class Inquiry')" class="px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs sm:text-sm shadow-md shadow-gold-400/35 border border-gold-500/40 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+            Join Our Classes
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2.5 rounded-xl bg-lavender-100 text-royal-700 hover:bg-lavender-200 border border-lavender-300">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-lavender-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#courses" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Classes &amp; Programs</a>
+      <a href="#trinity" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Trinity London Grade Exams</a>
+      <a href="#studio-lab" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Interactive Drum &amp; Keys Lab</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl hover:bg-lavender-100 text-plum-900 font-semibold">Location &amp; Contact</a>
+      <div class="pt-2 grid grid-cols-2 gap-3">
+        <a href="tel:+919500671323" class="py-3 rounded-xl bg-lavender-100 border border-royal-600/20 text-royal-700 font-bold text-xs flex items-center justify-center gap-1.5">
+          <i data-lucide="phone" class="w-4 h-4"></i> Call 9500671323
+        </a>
+        <button onclick="closeMobileMenu(); openEnrollModal('Free Demo Class Inquiry')" class="py-3 rounded-xl bg-gold-400 text-royal-900 font-extrabold text-xs shadow-sm">
+          Join Our Classes
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <!-- ==================== BRIGHT LAVENDER-TO-WHITE HERO SECTION ==================== -->
+  <section class="relative poster-hero-bg pt-12 pb-20 lg:pt-16 lg:pb-24 overflow-hidden border-b border-lavender-200">
+    <!-- Subtle Musical Staff Curves & Floating Notes (Matching Poster) -->
+    <svg class="absolute top-0 left-0 w-full h-72 opacity-30 pointer-events-none" viewBox="0 0 1440 280" fill="none" preserveAspectRatio="none">
+      <path d="M-40 160 C 320 40, 760 240, 1480 90" stroke="#8A28B0" stroke-width="1.5"/>
+      <path d="M-40 175 C 320 55, 760 255, 1480 105" stroke="#8A28B0" stroke-width="1.5"/>
+      <path d="M-40 190 C 320 70, 760 270, 1480 120" stroke="#8A28B0" stroke-width="1.5"/>
+      <path d="M-40 205 C 320 85, 760 285, 1480 135" stroke="#8A28B0" stroke-width="1.5"/>
+    </svg>
+
+    <!-- Decorative Floating Music Note & Top-Right Film Strip -->
+    <svg class="hidden md:block absolute top-10 left-8 w-20 h-20 text-royal-600/25 float-slow pointer-events-none" viewBox="0 0 64 64" fill="currentColor">
+      <path d="M24 12v31.1A7.96 7.96 0 0 0 20 42c-4.42 0-8 3.13-8 7s3.58 7 8 7 8-3.13 8-7V22h18v15.1A7.96 7.96 0 0 0 42 36c-4.42 0-8 3.13-8 7s3.58 7 8 7 8-3.13 8-7V12H24z"/>
+    </svg>
+
+    <svg class="hidden lg:block absolute -top-4 -right-6 w-64 h-40 text-royal-600/15 rotate-12 pointer-events-none" viewBox="0 0 220 120" fill="none">
+      <rect x="10" y="15" width="200" height="80" rx="8" stroke="currentColor" stroke-width="4"/>
+      <line x1="10" y1="32" x2="210" y2="32" stroke="currentColor" stroke-width="3"/>
+      <line x1="10" y1="78" x2="210" y2="78" stroke="currentColor" stroke-width="3"/>
+      <line x1="65" y1="32" x2="65" y2="78" stroke="currentColor" stroke-width="3"/>
+      <line x1="120" y1="32" x2="120" y2="78" stroke="currentColor" stroke-width="3"/>
+      <line x1="175" y1="32" x2="175" y2="78" stroke="currentColor" stroke-width="3"/>
+    </svg>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Column: Poster Brand Identity & Highlights -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- Golden Pill Badge ("Join Our Classes") -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400 text-royal-900 text-xs font-extrabold tracking-wide shadow-sm border border-gold-500/40">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Join Our Classes • Admissions Open in Coimbatore</span>
+          </div>
+
+          <!-- Brand Title + Royal Purple Brush-Stroke Ribbon -->
+          <div>
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-plum-900 leading-[1.12] tracking-tight">
+              Feather Film Creations
+            </h1>
+            <div class="mt-3 inline-block brush-ribbon px-7 py-2.5">
+              <span class="font-serif italic text-xl sm:text-2xl lg:text-3xl font-bold text-white tracking-wide">
+                Music &amp; Creative Studio
+              </span>
+            </div>
+            <div class="h-1.5 w-48 bg-gradient-to-r from-gold-400 to-gold-300 rounded-full mt-2 mx-auto lg:mx-0"></div>
+          </div>
+
+          <p class="text-base sm:text-lg text-plum-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Discover structured, hands-on training in <strong class="text-royal-800">Drums Classes</strong>, <strong class="text-royal-800">Keyboard Classes</strong>, <strong class="text-royal-800">Music Composing</strong>, and <strong class="text-royal-800">Video Editing</strong>—with certified coaching for <span class="font-bold text-royal-700 underline decoration-gold-400 decoration-2 underline-offset-4">Trinity London Grade Exams</span>.
+          </p>
+
+          <!-- 4 Royal Purple Core Program Pills (Matching Poster Layout) -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 max-w-2xl mx-auto lg:mx-0">
+            <a href="#courses" class="px-3.5 py-3 rounded-full bg-royal-700 hover:bg-royal-600 text-white shadow-md shadow-royal-700/20 flex items-center gap-2 justify-center transition-all">
+              <i data-lucide="disc" class="w-4 h-4 text-gold-400 shrink-0"></i>
+              <span class="text-xs font-bold">Drums Classes</span>
+            </a>
+            <a href="#courses" class="px-3.5 py-3 rounded-full bg-royal-700 hover:bg-royal-600 text-white shadow-md shadow-royal-700/20 flex items-center gap-2 justify-center transition-all">
+              <i data-lucide="piano" class="w-4 h-4 text-gold-400 shrink-0"></i>
+              <span class="text-xs font-bold">Keyboard Classes</span>
+            </a>
+            <a href="#courses" class="px-3.5 py-3 rounded-full bg-royal-700 hover:bg-royal-600 text-white shadow-md shadow-royal-700/20 flex items-center gap-2 justify-center transition-all">
+              <i data-lucide="music" class="w-4 h-4 text-gold-400 shrink-0"></i>
+              <span class="text-xs font-bold">Music Composing</span>
+            </a>
+            <a href="#courses" class="px-3.5 py-3 rounded-full bg-royal-700 hover:bg-royal-600 text-white shadow-md shadow-royal-700/20 flex items-center gap-2 justify-center transition-all">
+              <i data-lucide="clapperboard" class="w-4 h-4 text-gold-400 shrink-0"></i>
+              <span class="text-xs font-bold">Video Editing</span>
+            </a>
+          </div>
+
+          <!-- Primary Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+            <button onclick="openEnrollModal('Free Demo Class — General Inquiry')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-gold-400/40 border border-gold-500/40 transition-all cursor-pointer">
+              <span>Book a Demo Class</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <a href="tel:+919500671323" class="w-full sm:w-auto px-7 py-4 rounded-full bg-white hover:bg-lavender-100 text-royal-700 border-2 border-royal-700/25 font-bold text-sm flex items-center justify-center gap-2.5 shadow-sm transition-all">
+              <i data-lucide="phone-call" class="w-4 h-4 text-royal-700"></i>
+              <span>Call 9500671323</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Crisp White & Lavender Studio Card with Drum Kit + Keyboard Illustrations -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-white border-2 border-lavender-200 p-6 sm:p-8 shadow-xl shadow-royal-700/10">
+            <!-- Top Emblem & Trinity Badge -->
+            <div class="flex items-center justify-between gap-3 pb-4 border-b border-lavender-200">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-royal-600 animate-ping"></span>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-royal-700">Join Our Classes</span>
+              </div>
+              <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-gold-200 text-royal-900 border border-gold-400">
+                Trinity London Prep
+              </span>
+            </div>
+
+            <!-- Custom SVG Illustration: Maroon Acoustic Drum Kit + Electronic Keyboard on Stand -->
+            <div class="my-5 rounded-2xl bg-gradient-to-b from-lavender-100 to-lavender-50 border border-lavender-200 p-4 relative overflow-hidden">
+              <svg class="w-full h-48 mx-auto" viewBox="0 0 360 170" fill="none">
+                <!-- Background Musical Staff Arc -->
+                <path d="M10 35 Q180 5 350 40" stroke="#721C94" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+                <path d="M10 47 Q180 17 350 52" stroke="#721C94" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+                <path d="M10 59 Q180 29 350 64" stroke="#EAB308" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+
+                <!-- Drum Kit Illustration (Left - Maroon & Gold matching Poster) -->
+                <g transform="translate(26, 30)">
+                  <!-- Cymbals -->
+                  <ellipse cx="26" cy="24" rx="22" ry="5" fill="#EAB308" stroke="#CA8A04" stroke-width="1"/>
+                  <line x1="26" y1="24" x2="26" y2="112" stroke="#52525B" stroke-width="2.2"/>
+                  <ellipse cx="126" cy="30" rx="20" ry="4.5" fill="#EAB308" stroke="#CA8A04" stroke-width="1"/>
+                  <line x1="126" y1="30" x2="126" y2="112" stroke="#52525B" stroke-width="2.2"/>
+                  <!-- Rack Toms -->
+                  <rect x="46" y="38" width="26" height="20" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
+                  <rect x="78" y="38" width="26" height="20" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
+                  <!-- Snare & Floor Tom -->
+                  <rect x="20" y="64" width="28" height="16" rx="3" fill="#581023" stroke="#A1A1AA" stroke-width="1.5"/>
+                  <rect x="104" y="64" width="30" height="28" rx="4" fill="#6D132B" stroke="#D4D4D8" stroke-width="1.5"/>
+                  <!-- Bass Drum -->
+                  <circle cx="76" cy="86" r="27" fill="#18181B" stroke="#D4D4D8" stroke-width="3"/>
+                  <circle cx="76" cy="86" r="20" fill="#27272A" stroke="#F9C835" stroke-width="1.5"/>
+                  <text x="76" y="89" text-anchor="middle" fill="#F9C835" font-size="8" font-family="serif" font-weight="bold">FFC</text>
+                </g>
+
+                <!-- Electronic Keyboard on X-Stand (Right - matching Poster) -->
+                <g transform="translate(205, 50)">
+                  <!-- X-Stand -->
+                  <line x1="25" y1="45" x2="105" y2="96" stroke="#27272A" stroke-width="3.5" stroke-linecap="round"/>
+                  <line x1="105" y1="45" x2="25" y2="96" stroke="#27272A" stroke-width="3.5" stroke-linecap="round"/>
+                  <!-- Keyboard Chassis -->
+                  <rect x="5" y="18" width="120" height="32" rx="5" fill="#1F2937" stroke="#5B1377" stroke-width="1.8"/>
+                  <!-- LCD Screen -->
+                  <rect x="48" y="22" width="34" height="8" rx="2" fill="#38BDF8"/>
+                  <!-- White Keys -->
+                  <rect x="11" y="33" width="108" height="14" rx="2" fill="#FFFFFF"/>
+                  <!-- Black Keys -->
+                  <rect x="17" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="26" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="40" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="49" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="58" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="72" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="81" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="95" y="33" width="5" height="8" fill="#111827"/>
+                  <rect x="104" y="33" width="5" height="8" fill="#111827"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Golden-Yellow Banner from Poster: "Online Drums Classes Also Available" -->
+            <div class="rounded-2xl bg-gradient-to-r from-gold-300 via-gold-400 to-gold-300 p-4 text-royal-900 flex items-center justify-between gap-3 shadow-md border border-gold-500/40">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-300 flex items-center justify-center shrink-0 shadow-sm">
+                  <i data-lucide="laptop" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-extrabold leading-tight">Online Drums Classes Also Available</div>
+                  <div class="text-[11px] font-semibold text-royal-800">1-on-1 Live Multi-Camera Coaching</div>
+                </div>
+              </div>
+              <button onclick="openEnrollModal('Online Drums Classes (Live 1-on-1)')" class="px-3.5 py-2 rounded-xl bg-royal-700 hover:bg-royal-600 text-white text-xs font-bold shrink-0 shadow-sm transition-colors cursor-pointer">
+                Enroll
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE COURSE SHOWCASE SECTION ==================== -->
+  <section id="courses" class="py-20 bg-lavender-50 border-b border-lavender-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Feather Film Creations Curriculum</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mt-2">Our Studio Classes &amp; Programs</h2>
+          <p class="text-sm text-plum-600 mt-2 max-w-xl">
+            Structured practical training for beginners, hobbyists, aspiring cinema composers, and Trinity College London exam candidates.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-royal-700 text-white shadow-sm transition-all cursor-pointer">
+            All Programs (5)
+          </button>
+          <button data-filter="instrumental" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Instrumental
+          </button>
+          <button data-filter="creative" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Creative Studio
+          </button>
+          <button data-filter="online" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-plum-700 hover:bg-lavender-100 border border-lavender-300 transition-all cursor-pointer">
+            Online Available
+          </button>
+        </div>
+      </div>
+
+      <!-- Courses Grid -->
+      <div id="coursesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRINITY COLLEGE LONDON GRADE EXAMS SECTION ==================== -->
+  <section id="trinity" class="py-20 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Gold-Trimmed Card matching Poster's Trinity London Banner -->
+      <div class="rounded-3xl bg-gradient-to-br from-lavender-100 via-white to-gold-200/40 border-2 border-gold-400 p-7 sm:p-12 shadow-xl shadow-gold-400/15">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Left Info with Gold Rosette Medal & Trinity Wordmark -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-gold-400/40">
+              <div class="inline-flex items-center gap-3">
+                <!-- Gold Rosette Medal Badge -->
+                <div class="w-12 h-12 rounded-2xl bg-gold-400 text-royal-900 flex items-center justify-center shadow-md border border-gold-500">
+                  <i data-lucide="award" class="w-7 h-7"></i>
+                </div>
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-royal-700 block">Certified Coaching</span>
+                  <span class="text-xs font-semibold text-plum-600">Initial through Grade 8</span>
+                </div>
+              </div>
+
+              <!-- Trinity College London Style Wordmark -->
+              <div class="px-4 py-2 rounded-xl bg-white border border-lavender-300 shadow-sm text-right">
+                <div class="text-base font-extrabold tracking-widest text-plum-900 leading-none">TRINITY</div>
+                <div class="text-[9px] font-bold tracking-[0.18em] text-plum-600 mt-0.5">COLLEGE LONDON</div>
+              </div>
+            </div>
+
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 leading-tight">
+              Training for <span class="text-royal-700 underline decoration-gold-400 decoration-4 underline-offset-4">Trinity London</span> Grade Exams
+            </h2>
+
+            <p class="text-sm sm:text-base text-plum-700 leading-relaxed">
+              At <strong class="text-plum-900">Feather Film Creations</strong>, students receive structured syllabus coaching, sight-reading drills, technical rudiment mastery, and mock practical assessments for <strong class="text-royal-700">Trinity College London</strong> graded music examinations in <strong class="text-plum-900">Drums &amp; Percussion</strong> and <strong class="text-plum-900">Electronic Keyboard / Piano</strong>.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+              <div class="p-4 rounded-2xl bg-white border border-lavender-200 shadow-sm">
+                <div class="text-royal-700 font-extrabold text-sm mb-1">Drums &amp; Rock/Pop Grades</div>
+                <p class="text-xs text-plum-600">Groove precision, stick control, rudiments, backing-track performance, and session chart reading.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-lavender-200 shadow-sm">
+                <div class="text-royal-700 font-extrabold text-sm mb-1">Keyboard &amp; Theory Grades</div>
+                <p class="text-xs text-plum-600">Scales, arpeggios, voice registration, chord voicings, aural tests, and Trinity Music Theory prep.</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button onclick="openEnrollModal('Trinity London Grade Exam Preparation')" class="px-6 py-3.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-sm inline-flex items-center gap-2 shadow-lg shadow-royal-700/25 transition-all cursor-pointer">
+                <span>Register for Trinity Grade Prep</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Interactive Grade Roadmap Explorer -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-white border border-lavender-300 p-6 shadow-md">
+              <div class="flex items-center justify-between mb-4">
+                <div>
+                  <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-royal-700">Interactive Exam Roadmap</span>
+                  <h3 class="font-serif text-lg font-bold text-plum-900">Select Trinity Grade Level</h3>
+                </div>
+                <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-gold-400 text-royal-900">Grades 1 – 8</span>
+              </div>
+
+              <!-- Grade Selector Pills -->
+              <div class="grid grid-cols-3 gap-2 mb-5" id="trinityLevelTabs">
+                <button onclick="selectTrinityLevel('foundation')" data-level="foundation" class="trinity-tab py-2.5 px-3 rounded-xl bg-royal-700 text-white font-bold text-xs cursor-pointer transition-all shadow-sm">
+                  Initial – Grade 2
+                </button>
+                <button onclick="selectTrinityLevel('intermediate')" data-level="intermediate" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
+                  Grades 3 – 5
+                </button>
+                <button onclick="selectTrinityLevel('advanced')" data-level="advanced" class="trinity-tab py-2.5 px-3 rounded-xl bg-lavender-100 text-plum-700 hover:bg-lavender-200 font-semibold text-xs cursor-pointer transition-all">
+                  Grades 6 – 8
+                </button>
+              </div>
+
+              <!-- Dynamic Level Details Box -->
+              <div id="trinityLevelContent" class="p-5 rounded-xl bg-lavender-50 border border-lavender-200 space-y-3">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE STUDIO & SOUND PLAYGROUND (LIGHT THEME) ==================== -->
+  <section id="studio-lab" class="py-20 bg-lavender-50 border-y border-lavender-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Try Our Instruments Live</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mt-2">Interactive Drums &amp; Keyboard Studio</h2>
+        <p class="text-sm text-plum-600 mt-2">
+          Tap the drum pads, start the built-in practice beat/metronome groove, or play the 1-octave keyboard—synthesized live in your browser.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        
+        <!-- Left Card: Interactive Drum Kit Pads & Beat Sequencer -->
+        <div class="rounded-3xl bg-white border border-lavender-300 p-6 sm:p-7 shadow-lg">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shadow-sm">
+                <i data-lucide="disc" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-serif text-lg font-bold text-plum-900">Studio Drum Pad &amp; Groove</h3>
+                <p class="text-xs text-plum-600">Tap pads or play a Trinity Rock/Pop beat</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="metronomeToggleBtn" onclick="toggleMetronome()" class="px-3.5 py-2 rounded-full bg-lavender-100 hover:bg-lavender-200 text-royal-700 border border-royal-600/20 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                <i data-lucide="timer" class="w-3.5 h-3.5"></i>
+                <span id="metronomeBtnText">Metronome</span>
+              </button>
+              <button id="grooveToggleBtn" onclick="toggleDrumGroove()" class="px-4 py-2 rounded-full bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs flex items-center gap-1.5 shadow-sm transition-all cursor-pointer">
+                <i id="grooveIcon" data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+                <span id="grooveBtnText">Play Beat</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 6 Drum Pads -->
+          <div class="grid grid-cols-3 gap-3">
+            <button onclick="playDrumSound('kick')" id="pad-kick" class="h-24 rounded-2xl bg-gradient-to-b from-royal-700 to-royal-800 hover:from-royal-600 text-white shadow-md active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold">KICK</span>
+              <span class="text-[10px] font-mono text-gold-300">Bass Drum</span>
+            </button>
+            <button onclick="playDrumSound('snare')" id="pad-snare" class="h-24 rounded-2xl bg-gradient-to-b from-royal-700 to-royal-800 hover:from-royal-600 text-white shadow-md active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold">SNARE</span>
+              <span class="text-[10px] font-mono text-gold-300">Acoustic Rim</span>
+            </button>
+            <button onclick="playDrumSound('hihat')" id="pad-hihat" class="h-24 rounded-2xl bg-gradient-to-b from-royal-700 to-royal-800 hover:from-royal-600 text-white shadow-md active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold">HI-HAT</span>
+              <span class="text-[10px] font-mono text-gold-300">Closed Hat</span>
+            </button>
+            <button onclick="playDrumSound('tom1')" id="pad-tom1" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold text-plum-900">HIGH TOM</span>
+              <span class="text-[10px] font-mono text-royal-700">Rack Tom 1</span>
+            </button>
+            <button onclick="playDrumSound('tom2')" id="pad-tom2" class="h-24 rounded-2xl bg-lavender-100 hover:bg-lavender-200 border border-royal-600/20 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold text-plum-900">FLOOR TOM</span>
+              <span class="text-[10px] font-mono text-royal-700">Low Tom</span>
+            </button>
+            <button onclick="playDrumSound('crash')" id="pad-crash" class="h-24 rounded-2xl bg-gold-200 hover:bg-gold-300 border border-gold-400 active:scale-95 transition-all flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="text-sm font-extrabold text-royal-900">CRASH</span>
+              <span class="text-[10px] font-mono text-royal-800">Cymbal</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Card: Interactive 1-Octave Piano Keyboard Widget -->
+        <div class="rounded-3xl bg-white border border-lavender-300 p-6 sm:p-7 shadow-lg flex flex-col justify-between">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shadow-sm">
+                <i data-lucide="piano" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-serif text-lg font-bold text-plum-900">1-Octave Studio Keyboard</h3>
+                <p class="text-xs text-plum-600">Play C Major notes or trigger a film score chord</p>
+              </div>
+            </div>
+            <button onclick="playCinematicChord()" class="px-4 py-2 rounded-full bg-royal-700 hover:bg-royal-600 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all cursor-pointer">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-gold-400"></i>
+              <span>Play Film Chord</span>
+            </button>
+          </div>
+
+          <!-- 1-Octave Piano with White & Black Keys -->
+          <div class="relative h-48 bg-plum-900 p-3 rounded-2xl shadow-inner select-none">
+            <!-- 8 White Keys -->
+            <div class="grid grid-cols-8 gap-1.5 h-full">
+              <button onclick="playPianoNote(261.63, 'C4 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>C4</span>
+                <span class="text-[9px] text-plum-600">Sa</span>
+              </button>
+              <button onclick="playPianoNote(293.66, 'D4 (Ri)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>D4</span>
+                <span class="text-[9px] text-plum-600">Ri</span>
+              </button>
+              <button onclick="playPianoNote(329.63, 'E4 (Ga)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>E4</span>
+                <span class="text-[9px] text-plum-600">Ga</span>
+              </button>
+              <button onclick="playPianoNote(349.23, 'F4 (Ma)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>F4</span>
+                <span class="text-[9px] text-plum-600">Ma</span>
+              </button>
+              <button onclick="playPianoNote(392.00, 'G4 (Pa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>G4</span>
+                <span class="text-[9px] text-plum-600">Pa</span>
+              </button>
+              <button onclick="playPianoNote(440.00, 'A4 (Da)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>A4</span>
+                <span class="text-[9px] text-plum-600">Da</span>
+              </button>
+              <button onclick="playPianoNote(493.88, 'B4 (Ni)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>B4</span>
+                <span class="text-[9px] text-plum-600">Ni</span>
+              </button>
+              <button onclick="playPianoNote(523.25, 'C5 (Sa)')" class="rounded-b-xl bg-white hover:bg-gold-100 active:bg-gold-300 text-plum-900 font-extrabold text-xs flex flex-col justify-end items-center pb-2.5 shadow transition-colors cursor-pointer">
+                <span>C5</span>
+                <span class="text-[9px] text-plum-600">Sa</span>
+              </button>
+            </div>
+
+            <!-- 5 Black Sharp/Flat Keys Overlay -->
+            <button onclick="playPianoNote(277.18, 'C#4')" aria-label="C sharp 4" class="absolute top-3 left-[10.5%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+            <button onclick="playPianoNote(311.13, 'D#4')" aria-label="D sharp 4" class="absolute top-3 left-[22.8%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+            <button onclick="playPianoNote(369.99, 'F#4')" aria-label="F sharp 4" class="absolute top-3 left-[47.2%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+            <button onclick="playPianoNote(415.30, 'G#4')" aria-label="G sharp 4" class="absolute top-3 left-[59.4%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+            <button onclick="playPianoNote(466.16, 'A#4')" aria-label="A sharp 4" class="absolute top-3 left-[71.6%] w-[6.5%] h-24 rounded-b-lg bg-plum-900 hover:bg-royal-700 active:bg-gold-500 border border-plum-700 shadow-md cursor-pointer"></button>
+          </div>
+
+          <p id="synthStatusText" class="text-xs font-mono font-semibold text-royal-700 mt-3 text-center">
+            Click any key or drum pad above to audition live studio sound
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ADMISSION FORM & POSTER-STYLE ROYAL PURPLE FOOTER BANNER ==================== -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+        
+        <!-- Left: Poster-Inspired Royal Purple & Gold Contact Card -->
+        <div class="lg:col-span-5 rounded-3xl bg-royal-700 text-white border-t-4 border-gold-400 p-7 sm:p-9 flex flex-col justify-between shadow-xl shadow-royal-700/20">
+          <div class="space-y-6">
+            <div>
+              <span class="text-xs uppercase tracking-[0.25em] text-gold-300 font-extrabold">Visit Our Studio</span>
+              <h2 class="font-serif text-3xl font-bold text-white mt-1.5">Feather Film Creations</h2>
+              <p class="text-sm text-lavender-200 mt-1">Music &amp; Creative Studio • Coimbatore</p>
+            </div>
+
+            <!-- Phone & WhatsApp (Poster Bottom-Left Style) -->
+            <div class="p-4 rounded-2xl bg-royal-800/80 border border-gold-400/35 flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-gold-400 text-royal-900 flex items-center justify-center shrink-0 shadow-md">
+                <i data-lucide="phone-call" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <div class="text-xs text-lavender-200 uppercase tracking-wider font-semibold">Call / WhatsApp Admissions</div>
+                <a href="tel:+919500671323" class="text-2xl sm:text-3xl font-extrabold text-white hover:text-gold-300 transition-colors tracking-wide">
+                  9500671323
+                </a>
+              </div>
+            </div>
+
+            <!-- Exact Poster Address (Poster Bottom-Right Style) -->
+            <div class="p-4 rounded-2xl bg-royal-800/80 border border-white/15 flex items-start gap-4">
+              <div class="w-12 h-12 rounded-full bg-gold-400 text-royal-900 flex items-center justify-center shrink-0 shadow-md">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <div class="text-xs text-lavender-200 uppercase tracking-wider font-semibold">Studio Location</div>
+                <p class="text-sm sm:text-base font-bold text-white mt-1 leading-snug">
+                  No. 28, Desabandhu Street,<br>
+                  Ramnagar, Coimbatore – 641009
+                </p>
+                <a href="https://maps.google.com/?q=No.+28,+Desabandhu+Street,+Ramnagar,+Coimbatore+641009" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-gold-300 hover:text-white mt-2.5">
+                  <span>View Directions on Google Maps</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6 mt-6 border-t border-white/15 flex flex-wrap gap-3">
+            <a href="tel:+919500671323" class="flex-1 py-3.5 px-4 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs sm:text-sm text-center shadow-md transition-colors">
+              Call 9500671323
+            </a>
+            <a href="https://wa.me/919500671323?text=Hello%20Feather%20Film%20Creations!%20I%20would%20like%20to%20join%20your%20Music%20%26%20Creative%20Studio%20classes." target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold text-xs sm:text-sm text-center shadow-md transition-colors">
+              WhatsApp Enquiry
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Clean White Free Trial / Admission Booking Form -->
+        <div class="lg:col-span-7 rounded-3xl bg-lavender-50 border border-lavender-300 p-7 sm:p-9 shadow-lg">
+          <span class="text-xs uppercase tracking-[0.25em] text-royal-700 font-extrabold">Free Trial &amp; Admission</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-plum-900 mt-1">Book Your Free Demo Class</h3>
+          <p class="text-sm text-plum-600 mt-1.5">
+            Select your preferred course below and connect directly with our studio coordinator in Ramnagar, Coimbatore.
+          </p>
+
+          <form id="inlineContactForm" onsubmit="handleInlineFormSubmit(event)" class="mt-6 space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inlineName" class="block text-xs font-bold text-plum-700 mb-1.5">Student Name *</label>
+                <input id="inlineName" type="text" required placeholder="Enter student's name" class="w-full px-4 py-3 rounded-xl bg-white border border-lavender-300 text-sm text-plum-900 placeholder-plum-600/40 focus:outline-none focus:border-royal-600 focus:ring-2 focus:ring-royal-600/15">
+              </div>
+              <div>
+                <label for="inlinePhone" class="block text-xs font-bold text-plum-700 mb-1.5">Phone / WhatsApp Number *</label>
+                <input id="inlinePhone" type="tel" required minlength="10" maxlength="20" title="Enter a valid phone number with 10 to 13 digits" placeholder="e.g., 98765 43210" class="w-full px-4 py-3 rounded-xl bg-white border border-lavender-300 text-sm text-plum-900 placeholder-plum-600/40 focus:outline-none focus:border-royal-600 focus:ring-2 focus:ring-royal-600/15">
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inlineCourse" class="block text-xs font-bold text-plum-700 mb-1.5">Select Course *</label>
+                <select id="inlineCourse" class="w-full px-4 py-3 rounded-xl bg-white border border-lavender-300 text-sm text-plum-900 focus:outline-none focus:border-royal-600">
+                  <option value="Drums Classes (Offline Studio)">Drums Classes (Offline Studio)</option>
+                  <option value="Online Drums Classes (Live 1-on-1)">Online Drums Classes (Live 1-on-1)</option>
+                  <option value="Keyboard Classes">Keyboard Classes</option>
+                  <option value="Trinity London Grade Exam Training">Trinity London Grade Exam Training</option>
+                  <option value="Music Composing">Music Composing</option>
+                  <option value="Video Editing">Video Editing</option>
+                </select>
+              </div>
+              <div>
+                <label for="inlineMode" class="block text-xs font-bold text-plum-700 mb-1.5">Learning Mode</label>
+                <select id="inlineMode" class="w-full px-4 py-3 rounded-xl bg-white border border-lavender-300 text-sm text-plum-900 focus:outline-none focus:border-royal-600">
+                  <option value="In-Person (Ramnagar, Coimbatore)">In-Person (Ramnagar, Coimbatore)</option>
+                  <option value="Online Live Classes">Online Live Classes</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="inlineNotes" class="block text-xs font-bold text-plum-700 mb-1.5">Message / Preferred Batch (Optional)</label>
+              <textarea id="inlineNotes" rows="3" placeholder="Mention age group, prior musical experience, or preferred weekday/weekend timing..." class="w-full px-4 py-3 rounded-xl bg-white border border-lavender-300 text-sm text-plum-900 placeholder-plum-600/40 focus:outline-none focus:border-royal-600"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button type="submit" class="flex-1 py-3.5 px-6 rounded-xl bg-royal-700 hover:bg-royal-600 text-white font-bold text-sm shadow-md transition-all cursor-pointer">
+                Send Enquiry via WhatsApp
+              </button>
+              <button type="button" onclick="confirmInlineCallback()" class="py-3.5 px-6 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-sm shadow-sm transition-colors cursor-pointer">
+                Request Callback
+              </button>
+            </div>
+
+            <div id="inlineFeedbackBanner" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs font-semibold">
+              Thank you! Your enquiry for Feather Film Creations has been logged. Call or WhatsApp us anytime at <strong>9500671323</strong>.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ==================== POSTER-INSPIRED ROYAL PURPLE FOOTER ==================== -->
+  <footer class="bg-royal-700 text-white border-t-4 border-gold-400 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3.5 text-center md:text-left">
+          <div class="w-11 h-11 rounded-2xl bg-gold-400 text-royal-900 flex items-center justify-center font-serif font-extrabold text-base shadow-sm shrink-0">
+            FFC
+          </div>
+          <div>
+            <div class="font-serif text-xl font-bold text-white">Feather Film Creations — Music &amp; Creative Studio</div>
+            <div class="text-xs text-lavender-200 mt-0.5">No. 28, Desabandhu Street, Ramnagar, Coimbatore – 641009</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-semibold text-lavender-100">
+          <a href="#courses" class="hover:text-gold-300">Drums &amp; Keyboard</a>
+          <a href="#trinity" class="hover:text-gold-300">Trinity London Exams</a>
+          <a href="#courses" class="hover:text-gold-300">Music Composing</a>
+          <a href="#courses" class="hover:text-gold-300">Video Editing</a>
+          <a href="tel:+919500671323" class="px-3.5 py-1.5 rounded-full bg-gold-400 text-royal-900 font-extrabold">Ph: 9500671323</a>
+        </div>
+      </div>
+      <div class="mt-7 pt-5 border-t border-white/15 text-center text-xs text-lavender-200/80">
+        &copy; 2026 Feather Film Creations — Music &amp; Creative Studio, Coimbatore. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHT THEME ENROLLMENT MODAL ==================== -->
+  <div id="enrollModal" role="dialog" aria-modal="true" aria-labelledby="enrollModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-900/60 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg max-h-[calc(100vh-2rem)] overflow-y-auto rounded-3xl bg-white border-2 border-lavender-300 p-6 sm:p-8 shadow-2xl">
+      <button onclick="closeEnrollModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 transition-colors cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div id="enrollFormContainer">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-royal-700 font-extrabold">Feather Film Creations</span>
+        <h3 id="enrollModalTitle" class="font-serif text-2xl font-bold text-plum-900 mt-1">Join Our Classes</h3>
+        <p class="text-xs text-plum-600 mt-1">
+          No. 28, Desabandhu Street, Ramnagar, Coimbatore – 641009 • Ph: 9500671323
+        </p>
+
+        <form onsubmit="handleModalSubmit(event)" class="mt-5 space-y-4">
+          <div>
+            <label for="modalStudentName" class="block text-xs font-bold text-plum-700 mb-1">Student Name *</label>
+            <input id="modalStudentName" type="text" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded-xl bg-lavender-50 border border-lavender-300 text-sm text-plum-900 focus:outline-none focus:border-royal-600">
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="modalStudentPhone" class="block text-xs font-bold text-plum-700 mb-1">Mobile / WhatsApp *</label>
+              <input id="modalStudentPhone" type="tel" required minlength="10" maxlength="20" title="Enter a valid phone number with 10 to 13 digits" placeholder="Your contact number" class="w-full px-4 py-2.5 rounded-xl bg-lavender-50 border border-lavender-300 text-sm text-plum-900 focus:outline-none focus:border-royal-600">
+            </div>
+            <div>
+              <label for="modalStudentMode" class="block text-xs font-bold text-plum-700 mb-1">Preferred Mode</label>
+              <select id="modalStudentMode" class="w-full px-4 py-2.5 rounded-xl bg-lavender-50 border border-lavender-300 text-sm text-plum-900 focus:outline-none focus:border-royal-600">
+                <option value="Offline Studio (Coimbatore)">Offline Studio (Coimbatore)</option>
+                <option value="Online Live Classes">Online Live Classes</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="modalProgramInput" class="block text-xs font-bold text-plum-700 mb-1">Selected Class</label>
+            <input id="modalProgramInput" type="text" readonly class="w-full px-4 py-2.5 rounded-xl bg-gold-200/70 border border-gold-400 text-sm text-royal-900 font-bold">
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-royal-700 hover:bg-royal-600 text-white font-bold text-sm shadow-md transition-all cursor-pointer">
+            Confirm &amp; Connect via WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <div id="enrollSuccessContainer" class="hidden text-center py-6 space-y-4">
+        <div class="w-16 h-16 rounded-full bg-gold-200 border border-gold-400 text-royal-800 flex items-center justify-center mx-auto">
+          <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-plum-900">Enquiry Ready!</h3>
+        <p class="text-sm text-plum-700 max-w-sm mx-auto leading-relaxed">
+          Thank you for choosing <strong class="text-royal-700">Feather Film Creations</strong>. Call or WhatsApp us anytime at <strong class="text-plum-900">9500671323</strong> to confirm your class slot.
+        </p>
+        <button onclick="closeEnrollModal()" class="px-6 py-2.5 rounded-full bg-royal-700 hover:bg-royal-600 text-white text-sm font-bold cursor-pointer">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHT THEME SYLLABUS MODAL ==================== -->
+  <div id="syllabusModal" role="dialog" aria-modal="true" aria-labelledby="sylTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-900/60 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg max-h-[calc(100vh-2rem)] overflow-y-auto rounded-3xl bg-white border-2 border-lavender-300 p-6 sm:p-8 shadow-2xl">
+      <button onclick="closeSyllabusModal()" aria-label="Close Syllabus" class="absolute top-5 right-5 p-2 rounded-full bg-lavender-100 text-plum-700 hover:bg-lavender-200 cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <span id="sylBadge" class="text-[11px] uppercase tracking-[0.2em] text-royal-700 font-extrabold">Course Outline</span>
+      <h3 id="sylTitle" class="font-serif text-2xl font-bold text-plum-900 mt-1">Course Title</h3>
+      <p id="sylSubtitle" class="text-xs text-plum-600 mt-1">Mode &amp; Certification</p>
+      <p id="sylDesc" class="text-sm text-plum-700 mt-4 leading-relaxed"></p>
+      <div class="mt-5 p-4 rounded-2xl bg-lavender-50 border border-lavender-200">
+        <h4 class="text-xs font-extrabold uppercase tracking-wider text-royal-700 mb-2.5">What You Will Learn</h4>
+        <ul id="sylTopics" class="space-y-2 text-xs text-plum-800"></ul>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button onclick="closeSyllabusModal()" class="px-4 py-2.5 rounded-xl bg-lavender-100 text-plum-700 text-xs font-bold hover:bg-lavender-200 cursor-pointer">Close</button>
+        <button id="sylEnrollBtn" class="px-5 py-2.5 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 text-xs font-extrabold shadow-sm cursor-pointer">Join This Class</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: COURSES, TRINITY ROADMAP & WEB AUDIO ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('button:not([type])').forEach(button => {
+        button.type = 'button';
+      });
+      if (window.lucide) lucide.createIcons();
+      renderCourses('all');
+      selectTrinityLevel('foundation');
+    });
+
+    // -------------------- MOBILE NAVIGATION --------------------
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpening = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpening));
+    });
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    // -------------------- POSTER COURSES DATA --------------------
+    const coursesData = [
+      {
+        id: 'drums-classes',
+        tags: ['instrumental'],
+        badge: 'Instrumental & Trinity Grades',
+        title: 'Drums Classes',
+        subtitle: 'In-Studio Coimbatore • Trinity London Exam Prep',
+        icon: 'disc',
+        desc: 'Hands-on acoustic and electronic drum kit training covering posture, stick grip, timing, fills, rock/pop/film grooves, and Trinity London Grade Exams.',
+        topics: [
+          'Stick control, rudiments, coordination & metronome timing',
+          'Rock, Pop, Funk, Cinematic & Indian rhythm grooves',
+          'Drum notation reading & playing along to studio backing tracks',
+          'Complete preparation for Trinity College London Drum Grades (Initial – Grade 8)'
+        ]
+      },
+      {
+        id: 'online-drums',
+        tags: ['instrumental', 'online'],
+        badge: 'Online Drums Classes Also Available',
+        title: 'Online Drums Classes',
+        subtitle: 'Live 1-on-1 Interactive Video Sessions',
+        icon: 'laptop',
+        desc: 'Learn drums from the comfort of your home with multi-angle camera demonstrations, real-time feedback, digital practice sheets, and Trinity exam coaching.',
+        topics: [
+          'Live 1-on-1 personalized sessions for kids, teens & adults',
+          'Practice pad & acoustic/electronic drum kit curriculum',
+          'Weekly custom groove assignments & video progress reviews',
+          'Online digital Trinity College London exam preparation'
+        ]
+      },
+      {
+        id: 'keyboard-classes',
+        tags: ['instrumental', 'online'],
+        badge: 'Instrumental & Trinity Grades',
+        title: 'Keyboard Classes',
+        subtitle: 'Offline & Online • Trinity London Exam Prep',
+        icon: 'piano',
+        desc: 'Master two-hand coordination, chords, scales, melodies, accompaniment styles, and graded pieces for Trinity College London Electronic Keyboard & Piano exams.',
+        topics: [
+          'Finger dexterity, major/minor scales, arpeggios & chord progressions',
+          'Playing popular film songs, melodies & left-hand accompaniment',
+          'Staff notation sight-reading & ear training exercises',
+          'Structured coaching for Trinity London Keyboard Grade Exams'
+        ]
+      },
+      {
+        id: 'music-composing',
+        tags: ['creative'],
+        badge: 'Creative Studio',
+        title: 'Music Composing',
+        subtitle: 'DAW Arrangement, Melody Writing & Background Scoring',
+        icon: 'music',
+        desc: 'Turn musical ideas into complete songs, background scores, and instrumental arrangements using modern DAWs, MIDI orchestration, and harmonic theory.',
+        topics: [
+          'Songwriting structure, chord voicings & emotional motif creation',
+          'Digital Audio Workstation (DAW) workflow & virtual instruments',
+          'Background scoring (BGM) for short films, reels & independent cinema',
+          'Arranging, layering & basic studio mixing techniques'
+        ]
+      },
+      {
+        id: 'video-editing',
+        tags: ['creative'],
+        badge: 'Creative Studio',
+        title: 'Video Editing',
+        subtitle: 'Cut, Color Grading, Audio-Video Sync & Cinema Edits',
+        icon: 'clapperboard',
+        desc: 'Learn professional non-linear video editing for short films, music videos, YouTube content, and reels with rhythm-synced cuts and clean sound design.',
+        topics: [
+          'Timeline editing, pacing, transitions & multi-camera cutting',
+          'Syncing visuals to music beats, SFX & voiceovers',
+          'Color correction, title graphics & export settings for cinema/social',
+          'Hands-on portfolio project editing at Feather Film Creations'
+        ]
+      }
+    ];
+
+    function renderCourses(filter) {
+      const grid = document.getElementById('coursesGrid');
+      const list = filter === 'all' ? coursesData : coursesData.filter(c => c.tags.includes(filter));
+
+      grid.innerHTML = list.map(course => `
+        <div class="rounded-3xl bg-white border ${course.id === 'online-drums' ? 'border-gold-400 ring-2 ring-gold-300/50' : 'border-lavender-300'} p-6 flex flex-col justify-between hover:border-royal-600 hover:-translate-y-1 transition-all duration-300 shadow-md">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-[11px] font-extrabold px-3 py-1 rounded-full ${course.id === 'online-drums' ? 'bg-gold-400 text-royal-900 shadow-sm' : 'bg-lavender-100 text-royal-700 border border-royal-600/15'}">
+                ${course.badge}
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-royal-700 text-gold-400 flex items-center justify-center shrink-0 shadow-sm">
+                <i data-lucide="${course.icon}" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-plum-900 mb-1">${course.title}</h3>
+            <p class="text-xs font-semibold text-royal-700 mb-3">${course.subtitle}</p>
+            <p class="text-sm text-plum-600 leading-relaxed mb-5">${course.desc}</p>
+          </div>
+          <div class="pt-4 border-t border-lavender-200 flex items-center justify-between gap-3">
+            <button onclick="openSyllabusModal('${course.id}')" class="text-xs font-bold text-royal-700 hover:text-royal-900 inline-flex items-center gap-1 transition-colors cursor-pointer">
+              <span>Syllabus &amp; Details</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+            <button onclick="openEnrollModal('${course.title}')" class="px-4 py-2 rounded-xl bg-gold-400 hover:bg-gold-300 text-royal-900 font-extrabold text-xs shadow-sm transition-all cursor-pointer">
+              Join Class
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+          b.classList.add('bg-white', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+        });
+        btn.classList.remove('bg-white', 'text-plum-700', 'border', 'border-lavender-300', 'font-semibold');
+        btn.classList.add('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+        renderCourses(btn.dataset.filter);
+      });
+    });
+
+    // -------------------- TRINITY LONDON GRADE ROADMAP --------------------
+    const trinityLevels = {
+      foundation: {
+        title: 'Initial, Grade 1 & Grade 2 (Foundation)',
+        focus: 'Building strong rhythm, posture, basic notation & confidence',
+        points: [
+          'Drums: Basic single/double strokes, quarter & eighth-note rock/pop grooves, and 3 graded performance pieces.',
+          'Keyboard: Proper hand posture, C/G/F major scales, basic chords, voice changes, and melody playing.',
+          'Supporting Tests: Sight-reading, playback/improvisation, and musical knowledge Q&A.'
+        ]
+      },
+      intermediate: {
+        title: 'Grade 3, Grade 4 & Grade 5 (Intermediate)',
+        focus: 'Dynamic control, syncopation, complex time signatures & theory',
+        points: [
+          'Drums: Sixteenth-note fills, hi-hat foot splashes, shuffle/funk rhythms, and longer multi-section tracks.',
+          'Keyboard: Two-hand harmonic accompaniment, minor scales, modulation, and registration memory setups.',
+          'Trinity Music Theory: Essential Grade 5 Theory coaching required for higher practical grades.'
+        ]
+      },
+      advanced: {
+        title: 'Grade 6, Grade 7 & Grade 8 (Advanced / UCAS Accredited)',
+        focus: 'Performance artistry, studio session readiness & diploma prep',
+        points: [
+          'Drums: Odd time signatures (5/4, 7/8), Latin/jazz fusion grooves, solo improvisation, and rapid rudimental control.',
+          'Keyboard: Expressive dynamic phrasing, complex chord extensions, arranging, and recital-level repertoire.',
+          'Internationally recognized Trinity College London certification.'
+        ]
+      }
+    };
+
+    function selectTrinityLevel(key) {
+      const data = trinityLevels[key];
+      if (!data) return;
+      document.querySelectorAll('.trinity-tab').forEach(tab => {
+        if (tab.dataset.level === key) {
+          tab.classList.remove('bg-lavender-100', 'text-plum-700');
+          tab.classList.add('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+        } else {
+          tab.classList.remove('bg-royal-700', 'text-white', 'font-bold', 'shadow-sm');
+          tab.classList.add('bg-lavender-100', 'text-plum-700');
+        }
+      });
+
+      document.getElementById('trinityLevelContent').innerHTML = `
+        <div class="text-base font-serif font-bold text-plum-900">${data.title}</div>
+        <div class="text-xs font-bold text-royal-700">${data.focus}</div>
+        <ul class="space-y-2 pt-2 text-xs text-plum-700">
+          ${data.points.map(p => `<li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-royal-700 mt-1.5 shrink-0"></span><span>${p}</span></li>`).join('')}
+        </ul>
+      `;
+    }
+
+    // -------------------- MODALS & WHATSAPP ENQUIRY HANDLERS --------------------
+    function isValidPhone(value) {
+      const digits = value.replace(/\D/g, '');
+      return digits.length >= 10 && digits.length <= 13;
+    }
+
+    function openWhatsAppMessage(message) {
+      const popup = window.open(`https://wa.me/919500671323?text=${message}`, '_blank');
+      if (!popup) {
+        window.location.href = `https://wa.me/919500671323?text=${message}`;
+      }
+    }
+
+    function openEnrollModal(courseName) {
+      document.getElementById('modalProgramInput').value = courseName;
+      document.getElementById('enrollFormContainer').classList.remove('hidden');
+      document.getElementById('enrollSuccessContainer').classList.add('hidden');
+      const modal = document.getElementById('enrollModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeEnrollModal() {
+      const modal = document.getElementById('enrollModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('modalStudentName').value.trim();
+      const phone = document.getElementById('modalStudentPhone').value.trim();
+      const mode = document.getElementById('modalStudentMode').value;
+      const course = document.getElementById('modalProgramInput').value;
+      const phoneInput = document.getElementById('modalStudentPhone');
+
+      if (!isValidPhone(phone)) {
+        phoneInput.setCustomValidity('Enter a valid phone number with 10 to 13 digits.');
+        phoneInput.reportValidity();
+        return;
+      }
+      phoneInput.setCustomValidity('');
+
+      const msg = `Hello Feather Film Creations!%0A*New Class Enquiry*%0A• Name: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Class: ${encodeURIComponent(course)}%0A• Mode: ${encodeURIComponent(mode)}`;
+      openWhatsAppMessage(msg);
+
+      document.getElementById('enrollFormContainer').classList.add('hidden');
+      document.getElementById('enrollSuccessContainer').classList.remove('hidden');
+      e.target.reset();
+    }
+
+    function handleInlineFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('inlineName').value.trim();
+      const phone = document.getElementById('inlinePhone').value.trim();
+      const course = document.getElementById('inlineCourse').value;
+      const mode = document.getElementById('inlineMode').value;
+      const notes = document.getElementById('inlineNotes').value.trim();
+      const phoneInput = document.getElementById('inlinePhone');
+
+      if (!isValidPhone(phone)) {
+        phoneInput.setCustomValidity('Enter a valid phone number with 10 to 13 digits.');
+        phoneInput.reportValidity();
+        return;
+      }
+      phoneInput.setCustomValidity('');
+
+      const msg = `Hello Feather Film Creations!%0A*Class Enquiry from Website*%0A• Student: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Course: ${encodeURIComponent(course)}%0A• Mode: ${encodeURIComponent(mode)}${notes ? `%0A• Notes: ${encodeURIComponent(notes)}` : ''}`;
+      openWhatsAppMessage(msg);
+      const banner = document.getElementById('inlineFeedbackBanner');
+      banner.innerHTML = 'Thank you! Your enquiry details are ready to send through WhatsApp. Please complete the WhatsApp action to contact <strong>9500671323</strong>.';
+      banner.classList.remove('hidden');
+    }
+
+    function confirmInlineCallback() {
+      const form = document.getElementById('inlineContactForm');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const name = document.getElementById('inlineName').value.trim();
+      const phone = document.getElementById('inlinePhone').value.trim();
+      const phoneInput = document.getElementById('inlinePhone');
+      if (!isValidPhone(phone)) {
+        phoneInput.setCustomValidity('Enter a valid phone number with 10 to 13 digits.');
+        phoneInput.reportValidity();
+        return;
+      }
+      phoneInput.setCustomValidity('');
+
+      const course = document.getElementById('inlineCourse').value;
+      const mode = document.getElementById('inlineMode').value;
+      const notes = document.getElementById('inlineNotes').value.trim();
+      const msg = `Hello Feather Film Creations!%0A*Callback Request*%0A• Student: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Course: ${encodeURIComponent(course)}%0A• Preferred Mode: ${encodeURIComponent(mode)}${notes ? `%0A• Notes: ${encodeURIComponent(notes)}` : ''}`;
+      openWhatsAppMessage(msg);
+
+      const banner = document.getElementById('inlineFeedbackBanner');
+      banner.innerHTML = 'Your callback request is ready in WhatsApp. Please send the message to <strong>9500671323</strong> to complete the request.';
+      banner.classList.remove('hidden');
+    }
+
+    function openSyllabusModal(id) {
+      const c = coursesData.find(item => item.id === id);
+      if (!c) return;
+      document.getElementById('sylBadge').textContent = c.badge;
+      document.getElementById('sylTitle').textContent = c.title;
+      document.getElementById('sylSubtitle').textContent = c.subtitle;
+      document.getElementById('sylDesc').textContent = c.desc;
+      document.getElementById('sylTopics').innerHTML = c.topics.map(t => `
+        <li class="flex items-start gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-royal-700 mt-1.5 shrink-0"></span>
+          <span>${t}</span>
+        </li>
+      `).join('');
+      document.getElementById('sylEnrollBtn').onclick = () => {
+        closeSyllabusModal();
+        openEnrollModal(c.title);
+      };
+      const modal = document.getElementById('syllabusModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeSyllabusModal() {
+      const modal = document.getElementById('syllabusModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.getElementById('inlinePhone').addEventListener('input', (event) => event.target.setCustomValidity(''));
+    document.getElementById('modalStudentPhone').addEventListener('input', (event) => event.target.setCustomValidity(''));
+
+    document.getElementById('enrollModal').addEventListener('click', (event) => {
+      if (event.target === event.currentTarget) closeEnrollModal();
+    });
+
+    document.getElementById('syllabusModal').addEventListener('click', (event) => {
+      if (event.target === event.currentTarget) closeSyllabusModal();
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024) closeMobileMenu();
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      closeEnrollModal();
+      closeSyllabusModal();
+      closeMobileMenu();
+    });
+
+    // -------------------- WEB AUDIO API DRUM, METRONOME & KEYBOARD ENGINE --------------------
+    let audioCtx = null;
+    let grooveTimer = null;
+    let grooveStep = 0;
+    let metronomeTimer = null;
+    let metronomeBeat = 0;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new Ctx();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function flashPad(id) {
+      const el = document.getElementById(`pad-${id}`);
+      if (!el) return;
+      el.classList.add('ring-4', 'ring-gold-400', 'scale-95');
+      setTimeout(() => el.classList.remove('ring-4', 'ring-gold-400', 'scale-95'), 130);
+    }
+
+    function playDrumSound(type) {
+      const ctx = getAudioCtx();
+      const now = ctx.currentTime;
+      flashPad(type);
+
+      if (type === 'kick') {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(145, now);
+        osc.frequency.exponentialRampToValueAtTime(38, now + 0.25);
+        gain.gain.setValueAtTime(0.85, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.32);
+      } else if (type === 'snare' || type === 'hihat' || type === 'crash') {
+        const duration = type === 'crash' ? 0.65 : type === 'snare' ? 0.18 : 0.07;
+        const bufferSize = ctx.sampleRate * duration;
+        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+
+        const noise = ctx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = ctx.createBiquadFilter();
+        filter.type = type === 'snare' ? 'bandpass' : 'highpass';
+        filter.frequency.value = type === 'snare' ? 1400 : 6500;
+
+        const gain = ctx.createGain();
+        gain.gain.setValueAtTime(type === 'hihat' ? 0.28 : 0.5, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+        noise.start(now);
+      } else if (type === 'tom1' || type === 'tom2') {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        const startFreq = type === 'tom1' ? 210 : 135;
+        osc.frequency.setValueAtTime(startFreq, now);
+        osc.frequency.exponentialRampToValueAtTime(startFreq * 0.48, now + 0.28);
+        gain.gain.setValueAtTime(0.6, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.31);
+      }
+    }
+
+    function toggleMetronome() {
+      const btnText = document.getElementById('metronomeBtnText');
+      if (metronomeTimer) {
+        clearInterval(metronomeTimer);
+        metronomeTimer = null;
+        btnText.textContent = 'Metronome';
+        return;
+      }
+      const ctx = getAudioCtx();
+      metronomeBeat = 0;
+      btnText.textContent = 'Stop Click';
+      const click = () => {
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(metronomeBeat % 4 === 0 ? 1100 : 780, now);
+        gain.gain.setValueAtTime(0.25, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.07);
+        metronomeBeat++;
+      };
+      click();
+      metronomeTimer = setInterval(click, 500); // 120 BPM
+    }
+
+    function toggleDrumGroove() {
+      const btnText = document.getElementById('grooveBtnText');
+      const icon = document.getElementById('grooveIcon');
+      if (grooveTimer) {
+        clearInterval(grooveTimer);
+        grooveTimer = null;
+        btnText.textContent = 'Play Beat';
+        icon.setAttribute('data-lucide', 'play');
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      getAudioCtx();
+      grooveStep = 0;
+      btnText.textContent = 'Stop Beat';
+      icon.setAttribute('data-lucide', 'square');
+      if (window.lucide) lucide.createIcons();
+
+      const runStep = () => {
+        const s = grooveStep % 8;
+        playDrumSound('hihat');
+        if (s === 0 || s === 3 || s === 4) playDrumSound('kick');
+        if (s === 2 || s === 6) playDrumSound('snare');
+        if (s === 7) playDrumSound('tom1');
+        grooveStep++;
+      };
+
+      runStep();
+      grooveTimer = setInterval(runStep, 230);
+    }
+
+    function playPianoNote(freq, label) {
+      const ctx = getAudioCtx();
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const subOsc = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now);
+      subOsc.type = 'sine';
+      subOsc.frequency.setValueAtTime(freq * 2, now);
+
+      const subGain = ctx.createGain();
+      subGain.gain.value = 0.14;
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.32, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.95);
+
+      osc.connect(gain);
+      subOsc.connect(subGain);
+      subGain.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start(now);
+      subOsc.start(now);
+      osc.stop(now + 1.0);
+      subOsc.stop(now + 1.0);
+
+      if (label) {
+        document.getElementById('synthStatusText').textContent = `Playing Note: ${label} (${Math.round(freq)} Hz)`;
+      }
+    }
+
+    function playCinematicChord() {
+      const notes = [261.63, 329.63, 392.00, 493.88]; // Cmaj7 lush chord
+      notes.forEach((f, idx) => {
+        setTimeout(() => playPianoNote(f, null), idx * 55);
+      });
+      document.getElementById('synthStatusText').textContent = 'Playing Chord: C Major 7th (C4 - E4 - G4 - B4)';
+    }
+  </script>
+</body>
+</html>
